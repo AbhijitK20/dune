@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797700121924,
+  "lastUpdate": 1797701140752,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -737613,6 +737613,35 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic watch build time (warm, Linux)",
             "value": 3.0601379759533334,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "me@rgrinberg.com",
+            "name": "Rudi Grinberg",
+            "username": "rgrinberg"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "de9f9b08286ca831f0e96febc5f7d6358c462209",
+          "message": "fix(plugin): exit quietly on scheduler shutdown in shellcheck plugin (#18403)\n\nCatch Dune_scheduler.Shutdown.E and\nDune_util.Report_error.Already_reported\naround Scheduler.Run.go in plugin/shellcheck/shellcheck_rules.ml\n(matching\nbin/main.ml), so the plugin terminates silently with the appropriate\nexit\ncode when interrupted with SIGTERM instead of printing an uncaught\nexception and backtrace.\n\nFixes #17526\n\nSigned-off-by: Rudi Grinberg <me@rgrinberg.com>",
+          "timestamp": "2026-12-20T01:14:37+08:00",
+          "tree_id": "a1ff7225d8621ae4546da533abcfca1a91778861",
+          "url": "https://github.com/ocaml/dune/commit/de9f9b08286ca831f0e96febc5f7d6358c462209"
+        },
+        "date": 1797700656837,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic watch build time (warm, Linux)",
+            "value": 3.1860890431799995,
             "unit": "seconds"
           }
         ]
