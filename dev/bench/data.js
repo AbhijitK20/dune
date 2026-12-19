@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797694618713,
+  "lastUpdate": 1797695175368,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -737298,6 +737298,35 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic watch build time (warm, Linux)",
             "value": 3.728411925173333,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "anmonteiro@gmail.com",
+            "name": "Antonio Nuno Monteiro",
+            "username": "anmonteiro"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "220fd5abf3f8721cc9e606e729b679837992bd20",
+          "message": "refactor(odoc): reuse external library name (#18368)\n\nReuse the external library name when constructing its fallback documentation path.\n\nSigned-off-by: Antonio Nuno Monteiro <anmonteiro@gmail.com>",
+          "timestamp": "2026-12-19T15:37:29Z",
+          "tree_id": "3d491cf6f83863d2a3c059c4cd2d7087ae2f429c",
+          "url": "https://github.com/ocaml/dune/commit/220fd5abf3f8721cc9e606e729b679837992bd20"
+        },
+        "date": 1797694799825,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic watch build time (warm, Linux)",
+            "value": 3.08683101588,
             "unit": "seconds"
           }
         ]
