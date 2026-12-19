@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797701888196,
+  "lastUpdate": 1797702125496,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -524583,6 +524583,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic build time (warm, Linux)",
             "value": 0.4213621600133333,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "me@rgrinberg.com",
+            "name": "Rudi Grinberg",
+            "username": "rgrinberg"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "23399824571deeb66a877735a097dcf69f1f4a2f",
+          "message": "fix: ignore promoted copy_files with --ignore-promoted-rules since 3.26 (#18347)\n\n`--ignore-promoted-rules` (and `-p`) ignores rules with `(mode\npromote)`, as the docs of `copy_files` say, but `copy_files` stanzas in\npromote mode were still run. They are now ignored too, starting with\nlang 3.26 so that existing projects keep their behaviour.\n\nThe first commit adds a cram test that records the current behaviour.\nThe fix flips it for 3.26. #18346 fixes the same function for `ocamllex`\nand `ocamlyacc`, so whichever lands second needs a small rebase.\n\nFixes #10588",
+          "timestamp": "2026-12-20T01:26:55+08:00",
+          "tree_id": "b6c991fe821956e7aa77707fbd3893170d10577a",
+          "url": "https://github.com/ocaml/dune/commit/23399824571deeb66a877735a097dcf69f1f4a2f"
+        },
+        "date": 1797702123797,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic build time (cold, Linux)",
+            "value": 44.63933365911333,
+            "unit": "seconds"
+          },
+          {
+            "name": "synthetic build time (warm, Linux)",
+            "value": 0.37793697064000004,
             "unit": "seconds"
           }
         ]
