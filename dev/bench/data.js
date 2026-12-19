@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797704692233,
+  "lastUpdate": 1797721990392,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -737802,6 +737802,35 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic watch build time (warm, Linux)",
             "value": 2.833928947973334,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "anmonteiro@gmail.com",
+            "name": "Antonio Nuno Monteiro",
+            "username": "anmonteiro"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "0a578498987fa30086f78157af1870ebd77c59e4",
+          "message": "test(merlin): reproduce stale .copy-db entries after plain copies (#18461)\n\nReproduce stale Merlin mappings when a plain `copy` overwrites a `copy#` destination in the same action. Related to #17978, #17962 and #18219.\n\n019ea5b2-acde-7141-bcbd-e3c833c8eefe\n\nSigned-off-by: Antonio Nuno Monteiro <anmonteiro@gmail.com>",
+          "timestamp": "2026-12-19T23:02:24Z",
+          "tree_id": "6ffcdd0bbf0a74aa2538971e45f9cb2d341d1fdb",
+          "url": "https://github.com/ocaml/dune/commit/0a578498987fa30086f78157af1870ebd77c59e4"
+        },
+        "date": 1797721504656,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic watch build time (warm, Linux)",
+            "value": 3.82194004644,
             "unit": "seconds"
           }
         ]
