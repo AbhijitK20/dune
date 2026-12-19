@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797704438416,
+  "lastUpdate": 1797704692233,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -524617,6 +524617,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic build time (warm, Linux)",
             "value": 0.37793697064000004,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "anmonteiro@gmail.com",
+            "name": "Antonio Nuno Monteiro",
+            "username": "anmonteiro"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "a7a07472341cefe46cd23cffd7ba51130a0cb604",
+          "message": "refactor(exe): reuse executable project (#18369)\n\nReuse the executable’s project when selecting dialects for its Merlin configuration.\n\nSigned-off-by: Antonio Nuno Monteiro <anmonteiro@gmail.com>",
+          "timestamp": "2026-12-19T17:46:20Z",
+          "tree_id": "5dc1f54107b0bf77099251fe07ca0e98008e2486",
+          "url": "https://github.com/ocaml/dune/commit/a7a07472341cefe46cd23cffd7ba51130a0cb604"
+        },
+        "date": 1797704689547,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic build time (cold, Linux)",
+            "value": 47.45282503525333,
+            "unit": "seconds"
+          },
+          {
+            "name": "synthetic build time (warm, Linux)",
+            "value": 0.41979035462,
             "unit": "seconds"
           }
         ]
