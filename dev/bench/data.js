@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797699212862,
+  "lastUpdate": 1797699858072,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -737550,6 +737550,35 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic watch build time (warm, Linux)",
             "value": 2.3703896967666664,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "me@rgrinberg.com",
+            "name": "Rudi Grinberg",
+            "username": "rgrinberg"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "e90f71240c240a3f289197e73978a2b47dc39bf9",
+          "message": "fix(rule-plugins): format plugin errors as user errors (#18363)\n\nReport rule plugin failures as user errors pointing at the invocation\nlocation instead of letting RPC Response.Error.E exceptions escape as\ninternal errors:\n\n- Callback RPC errors unwrap exception messages from the\nunexpected-error\n  payload and attach any captured plugin output.\n- Unexpected exits and disconnects (before connecting or while serving a\n  request) wait for the process exit status and report the exit code or\n  signal together with captured plugin output.\n- Spawn failures report Unix errors at the plugin definition location.\n\nRefs #17526\n\nSigned-off-by: Rudi Grinberg <me@rgrinberg.com>",
+          "timestamp": "2026-12-20T00:44:32+08:00",
+          "tree_id": "1d9c0df43a5e4a4806089e8ecae4cf0bbfe9fe05",
+          "url": "https://github.com/ocaml/dune/commit/e90f71240c240a3f289197e73978a2b47dc39bf9"
+        },
+        "date": 1797699538099,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic watch build time (warm, Linux)",
+            "value": 3.0601379759533334,
             "unit": "seconds"
           }
         ]
