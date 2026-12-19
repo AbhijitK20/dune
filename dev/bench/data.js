@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797697881576,
+  "lastUpdate": 1797698200890,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -524447,6 +524447,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic build time (warm, Linux)",
             "value": 0.33884664772000006,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "me@rgrinberg.com",
+            "name": "Rudi Grinberg",
+            "username": "rgrinberg"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "1e89d19133a3932733171bded16cdbba0c718ffb",
+          "message": "fix(dune_pkg): detect archive driver from URL instead of cache path in Mount (#18378)\n\nSelects the archive driver in `Mount.of_opam_url` from `OpamUrl.base_url\nurl` instead of the extensionless cache file path (`0`), so `.zip` HTTP\narchive pins use the zip extractor rather than defaulting to `tar`.\nFlips the repro test from #18372.\n\nSigned-off-by: Rudi Grinberg <me@rgrinberg.com>",
+          "timestamp": "2026-12-19T23:58:50+08:00",
+          "tree_id": "5ca87177cea5a3c7b2c49d8f8d2af10c1637d108",
+          "url": "https://github.com/ocaml/dune/commit/1e89d19133a3932733171bded16cdbba0c718ffb"
+        },
+        "date": 1797698199815,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic build time (cold, Linux)",
+            "value": 61.914970658760005,
+            "unit": "seconds"
+          },
+          {
+            "name": "synthetic build time (warm, Linux)",
+            "value": 0.4847182838000001,
             "unit": "seconds"
           }
         ]
