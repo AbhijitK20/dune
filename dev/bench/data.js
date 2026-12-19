@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797695441708,
+  "lastUpdate": 1797695967598,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -737361,6 +737361,35 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic watch build time (warm, Linux)",
             "value": 3.08683101588,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "me@rgrinberg.com",
+            "name": "Rudi Grinberg",
+            "username": "rgrinberg"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "bd6bbe3f62e38e6bac8a83ec38de38e309541934",
+          "message": "fix(predicate_lang): fix True/False inversion and extra list wrapping in encode (#18374)\n\nFixes `Predicate_lang.encode` so `True` encodes as `(and)`, `False`\nencodes as `(or)`, and `And`/`Or` emit `(and elem ...)` / `(or elem\n...)` directly rather than wrapping operands in an extra list. Flips the\nrepro test from #18372.\n\nSigned-off-by: Rudi Grinberg <me@rgrinberg.com>",
+          "timestamp": "2026-12-19T23:48:56+08:00",
+          "tree_id": "3ab39e628440217c3df593d84a8737a5caa3590f",
+          "url": "https://github.com/ocaml/dune/commit/bd6bbe3f62e38e6bac8a83ec38de38e309541934"
+        },
+        "date": 1797695625392,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic watch build time (warm, Linux)",
+            "value": 2.3284010977466667,
             "unit": "seconds"
           }
         ]
