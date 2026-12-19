@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797698200890,
+  "lastUpdate": 1797699015940,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -737487,6 +737487,35 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic watch build time (warm, Linux)",
             "value": 3.7270868439000004,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "me@rgrinberg.com",
+            "name": "Rudi Grinberg",
+            "username": "rgrinberg"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "3cfb1f861612e00643c7a9c36ab8dd045481ea16",
+          "message": "fix(cache): use Fpath.rename_noreplace in Util.add_atomically (#18361)\n\nAdd `Fpath.rename_noreplace` in `Stdune` and use it in\n`Dune_cache.Util.add_atomically` to eliminate the `Fpath.exists` +\n`Unix.rename` race in `Copy` cache mode and reduce `Hardlink` mode's\n`link` + temp `unlink` to a single syscall.\n\n- `Fpath.rename_noreplace` uses `renameat2(..., RENAME_NOREPLACE)` on\nLinux, `renamex_np(..., RENAME_EXCL)` on macOS, and `MoveFileExW(...,\n0)` on Windows, returning `` `Already_exists `` if the destination\nexists and `` `Unsupported `` on platforms or filesystems that do not\nsupport it.\n- `Util.add_atomically` tries `Optimistically.rename_noreplace` first\n(creating missing parent directories on `ENOENT`), falling back to\nhardlinking in `Hardlink` mode or `Fpath.exists` + `Unix.rename` in\n`Copy` mode only when `` `Unsupported `` is returned.\n- In `Util.write_atomically`, because `MoveFileExW` moves the temporary\nfile instead of leaving a temporary hardlink to unlink, the Windows\n`chmod` workaround for `Hardlink` mode is no longer needed.",
+          "timestamp": "2026-12-20T00:36:13+08:00",
+          "tree_id": "e647029413bd95bb9896e9d8e4b85c1e682cca7c",
+          "url": "https://github.com/ocaml/dune/commit/3cfb1f861612e00643c7a9c36ab8dd045481ea16"
+        },
+        "date": 1797698676681,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic watch build time (warm, Linux)",
+            "value": 2.3703896967666664,
             "unit": "seconds"
           }
         ]
