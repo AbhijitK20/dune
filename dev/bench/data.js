@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797762052002,
+  "lastUpdate": 1797762313252,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -525263,6 +525263,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic build time (warm, Linux)",
             "value": 0.42372797702000004,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "me@rgrinberg.com",
+            "name": "Rudi Grinberg",
+            "username": "rgrinberg"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "258a96d363f310319208ed46bbc2da3f0af481fe",
+          "message": "refactor: export Stdune.phys_equal and remove redundant Stdune self-aliases (#18545)\n\nTwo focused commits:\n1. Export `phys_equal` from `Stdune` and drop duplicate local\ndefinitions in `src/{dune_engine,source,dune_rules}/import.ml`.\n2. Remove leftover `module X = X` self-aliases (`Console`,\n`Execution_env`, `Log`, `Display`, `Sandbox_mode`) in files where\n`Stdune` is already opened or included.\n\n---------\n\nSigned-off-by: Rudi Grinberg <me@rgrinberg.com>",
+          "timestamp": "2026-12-20T18:12:27+08:00",
+          "tree_id": "e63a3c053135c791de0db226486396ddb4944bbe",
+          "url": "https://github.com/ocaml/dune/commit/258a96d363f310319208ed46bbc2da3f0af481fe"
+        },
+        "date": 1797762311790,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic build time (cold, Linux)",
+            "value": 49.5496007479,
+            "unit": "seconds"
+          },
+          {
+            "name": "synthetic build time (warm, Linux)",
+            "value": 0.41622553961333336,
             "unit": "seconds"
           }
         ]
