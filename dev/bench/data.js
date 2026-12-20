@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797735418761,
+  "lastUpdate": 1797735687799,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -524753,6 +524753,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic build time (warm, Linux)",
             "value": 0.4473565429133333,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "me@rgrinberg.com",
+            "name": "Rudi Grinberg",
+            "username": "rgrinberg"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "386c484cc8d5e750bd6e259d325e443ee81248b0",
+          "message": "refactor(stdune): use caml_alloc_some directly in wait4_stubs.c (#18429)\n\nDrop the pre-4.12 caml_alloc_some_compat helper and call caml_alloc_some\ndirectly, since Dune requires OCaml >= 4.14.\n\nSigned-off-by: Rudi Grinberg <me@rgrinberg.com>",
+          "timestamp": "2026-12-20T10:47:42+08:00",
+          "tree_id": "57556a1120f42eeeadf0b08f0e80868d3300b852",
+          "url": "https://github.com/ocaml/dune/commit/386c484cc8d5e750bd6e259d325e443ee81248b0"
+        },
+        "date": 1797735686404,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic build time (cold, Linux)",
+            "value": 51.39582442572,
+            "unit": "seconds"
+          },
+          {
+            "name": "synthetic build time (warm, Linux)",
+            "value": 0.43454500011999997,
             "unit": "seconds"
           }
         ]
