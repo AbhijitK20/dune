@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797806473584,
+  "lastUpdate": 1797806713683,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -526113,6 +526113,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic build time (warm, Linux)",
             "value": 0.4746701342933333,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "anmonteiro@gmail.com",
+            "name": "Antonio Nuno Monteiro",
+            "username": "anmonteiro"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "d9a846634f859c245802f87f172ef6c1efe85225",
+          "message": "test(merlin): reproduce copy# mappings from failed rules (#18467)\n\nShow that a `copy#` mapping survives even when the rule fails to produce\nall its targets. Follows #18466.\n\n019ea5b2-acde-7141-bcbd-e3c833c8eefe\n\nSigned-off-by: Antonio Nuno Monteiro <anmonteiro@gmail.com>",
+          "timestamp": "2026-12-20T14:23:51-08:00",
+          "tree_id": "1f037a6b37efb706f28cf33f82e93eb19f0c1f5c",
+          "url": "https://github.com/ocaml/dune/commit/d9a846634f859c245802f87f172ef6c1efe85225"
+        },
+        "date": 1797806712277,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic build time (cold, Linux)",
+            "value": 46.086017124646666,
+            "unit": "seconds"
+          },
+          {
+            "name": "synthetic build time (warm, Linux)",
+            "value": 0.4222202416133334,
             "unit": "seconds"
           }
         ]
