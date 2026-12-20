@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797799289061,
+  "lastUpdate": 1797799821513,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -740259,6 +740259,35 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic watch build time (warm, Linux)",
             "value": 2.3643970621933335,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "anmonteiro@gmail.com",
+            "name": "Antonio Nuno Monteiro",
+            "username": "anmonteiro"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "811751b512362bf68dc29e23ec071e14a8a1fef8",
+          "message": "test(merlin): reproduce stale copy# mappings when a target changes producers (#18466)\n\nCompare incremental and clean source lookups when another rule or a\nsource file replaces a `copy#` target. Follows #18465.\n\n019ea5b2-acde-7141-bcbd-e3c833c8eefe\n\nSigned-off-by: Antonio Nuno Monteiro <anmonteiro@gmail.com>",
+          "timestamp": "2026-12-20T12:30:43-08:00",
+          "tree_id": "861d96854fdc01d0ea66d480f83e12173f86cf63",
+          "url": "https://github.com/ocaml/dune/commit/811751b512362bf68dc29e23ec071e14a8a1fef8"
+        },
+        "date": 1797799472573,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic watch build time (warm, Linux)",
+            "value": 2.328434790253333,
             "unit": "seconds"
           }
         ]
