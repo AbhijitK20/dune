@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797784849801,
+  "lastUpdate": 1797785117638,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -525671,6 +525671,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic build time (warm, Linux)",
             "value": 0.37743984897333344,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "me@rgrinberg.com",
+            "name": "Rudi Grinberg",
+            "username": "rgrinberg"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "b74d6f705d71a451e6c2c8da6bf508135292315e",
+          "message": "feat(rpc,monitor): register batch builds in dune/rpc-batch and discover them in dune monitor (#17879)\n\nMakes running batch builds globally discoverable by `dune monitor`'s\nWorkspace Switcher (`W`) without affecting existing `dune/rpc` registry\ncallers (`dune rpc status`, editors, LSP):\n\n1. **Commit 1 (`feat(rpc): register batch builds in separate\ndune/rpc-batch registry directory`)**:\n- Adds `Config.batch_dir` (`$XDG_RUNTIME_DIR/dune/rpc-batch`, sibling of\n`dune/rpc`) and `Config.register_batch` to `Dune_rpc.Private.Registry`\n(leaving `Dune_rpc.V1.Registry`, `watch_dir`, `register`, and `Poll`\nuntouched so existing callers never see batch builds or `EISDIR`\nerrors).\n- Extends internal server registry mode from `[ `Add | `Skip ]` to `[\n`Watch | `Batch | `Skip ]` and passes `` `Batch `` for batch builds in\n`bin/common.ml`.\n- Swallows `Unix_error`/`Sys_error` during batch registry writes so an\nunavailable/read-only XDG dir never breaks a batch build, while still\ncleaning up written entries on exit.\n- Adds unit coverage in\n`test/expect-tests/dune_rpc_e2e/dune_rpc_registry_test.ml` and updates\n`test/blackbox-tests/test-cases/core/watching/rpc-registry.t`.\n\n2. **Commit 2 (`feat(monitor): discover and display batch builds in\nworkspace switcher`)**:\n- Adds `Instance.Mode.t = Watch | Batch` to `Workspace_registry`, scans\nboth `watch_dir` and `batch_dir` with existing `Pid.check` + `S_SOCK`\nverification, and explicitly labels every entry `[watch]` or `[batch]`\nin the Workspace Switcher (`W`).\n- Resolves relative `root` entries (such as `.` written by Dune when\ninvoked from the workspace root) from `<ws>/<build>/.rpc/dune` Unix\nsocket paths so live watch and batch builds invoked from the workspace\nroot are discovered rather than silently dropped.\n- Adds unit tests in `cli_tests.ml` and `view_tests.ml` and end-to-end\ncoverage in `otherlibs/dune-monitor/test/batch-monitor-client.t`.",
+          "timestamp": "2026-12-21T00:29:37+08:00",
+          "tree_id": "a0ad7a2eaf32aa6adcd5a80145f68784c2b36660",
+          "url": "https://github.com/ocaml/dune/commit/b74d6f705d71a451e6c2c8da6bf508135292315e"
+        },
+        "date": 1797785115659,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic build time (cold, Linux)",
+            "value": 51.22719686356,
+            "unit": "seconds"
+          },
+          {
+            "name": "synthetic build time (warm, Linux)",
+            "value": 0.44085334255333336,
             "unit": "seconds"
           }
         ]
