@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797735687799,
+  "lastUpdate": 1797736324398,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -738054,6 +738054,35 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic watch build time (warm, Linux)",
             "value": 3.11848537176,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "me@rgrinberg.com",
+            "name": "Rudi Grinberg",
+            "username": "rgrinberg"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "f624c755d6dd4b0b0a167208fdf2f50e358c3e38",
+          "message": "fix(rpc): normalize User_error diagnostics via Report_error (#18400)\n\nNormalize `User_error.E` exceptions through\n`Dune_util.Report_error.user_message` in `Build_system_error.of_exn` so\nRPC diagnostics include memo stack context (`-> required by ...`), strip\n`Loc.none` on compound entries, and propagate the outer `context` to\ncompound entries.\n\nIn `Dune_rpc_impl.Diagnostics.diagnostic_of_error`, prepend a `Context:\n<name>` header for non-default, non-sandbox contexts so multi-context\nbuild errors over RPC identify their context.\n\nSigned-off-by: Rudi Grinberg <me@rgrinberg.com>",
+          "timestamp": "2026-12-20T10:51:24+08:00",
+          "tree_id": "b4fb9a324e76516c0f0fe7a6cfd2465cc9827801",
+          "url": "https://github.com/ocaml/dune/commit/f624c755d6dd4b0b0a167208fdf2f50e358c3e38"
+        },
+        "date": 1797735845722,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic watch build time (warm, Linux)",
+            "value": 3.8416110975799995,
             "unit": "seconds"
           }
         ]
