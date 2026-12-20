@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797746125465,
+  "lastUpdate": 1797746416377,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -525025,6 +525025,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic build time (warm, Linux)",
             "value": 0.4330484254266667,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "me@rgrinberg.com",
+            "name": "Rudi Grinberg",
+            "username": "rgrinberg"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "cc19653cf571182be8319199ddf52af39ee1112b",
+          "message": "refactor(dune_lang): simplify Js_of_ocaml.Flags.make without rank-2 Proj (#18420)\n\nSimplify Js_of_ocaml.Flags.make directly without the rank-2 polymorphic\nProj wrapper.\n\nSigned-off-by: Rudi Grinberg <me@rgrinberg.com>",
+          "timestamp": "2026-12-20T13:38:34+08:00",
+          "tree_id": "71759a9895e4f4f7f9c3fa3caffe4eb79ac9b525",
+          "url": "https://github.com/ocaml/dune/commit/cc19653cf571182be8319199ddf52af39ee1112b"
+        },
+        "date": 1797746414472,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic build time (cold, Linux)",
+            "value": 55.69683189099334,
+            "unit": "seconds"
+          },
+          {
+            "name": "synthetic build time (warm, Linux)",
+            "value": 0.4763878947133333,
             "unit": "seconds"
           }
         ]
