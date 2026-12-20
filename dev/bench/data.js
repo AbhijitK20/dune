@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797747383177,
+  "lastUpdate": 1797748259490,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -738621,6 +738621,35 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic watch build time (warm, Linux)",
             "value": 3.7363650585533335,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "me@rgrinberg.com",
+            "name": "Rudi Grinberg",
+            "username": "rgrinberg"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "e2ae9f3c9d76a751f019028fdce86885b1820a12",
+          "message": "perf(cache): scan cache once for dune cache trim --size (#18292)\n\n`dune cache trim --size` previously called `Trimmer.overhead_size ()` in\n`bin/cache.ml` to compute `overhead - size`, and `Trimmer.trim` then\nscanned and `stat`ed the entire cache a second time (also leaving a\nTOCTOU window between the two scans).\n\nChange `Trimmer.trim` to take ``goal:[ `By of int64 | `To of int64 ]``\nand fold `unused_files_in_cache ()` into `(files, overhead)` in a single\npass, removing `unused_files_size` and guarding `size <= 0L` against\n`Int64.sub` wraparound.\n\nSigned-off-by: Rudi Grinberg <me@rgrinberg.com>",
+          "timestamp": "2026-12-20T14:11:26+08:00",
+          "tree_id": "360d1583b6bcb2d272ef9adb398b0bbe376cf165",
+          "url": "https://github.com/ocaml/dune/commit/e2ae9f3c9d76a751f019028fdce86885b1820a12"
+        },
+        "date": 1797747777292,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic watch build time (warm, Linux)",
+            "value": 3.7755437950733337,
             "unit": "seconds"
           }
         ]
