@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797766213359,
+  "lastUpdate": 1797766492192,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -525365,6 +525365,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic build time (warm, Linux)",
             "value": 0.4869748946266667,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "me@rgrinberg.com",
+            "name": "Rudi Grinberg",
+            "username": "rgrinberg"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "e9ef28c67d1c3ed8bbebfd26ba15111083236a8d",
+          "message": "refactor(dune_rules): guard Rule_plugin_runner.get_process against stop (#18520)\n\nTrack a `stopped` flag under `process_mutex` in `Rule_plugin_runner`:\n\n- Acquire `process_mutex` in `stop` to set `stopped` and drain\n`processes` idempotently before stopping them and closing `pool`.\n- Reject `get_process` after `stop` before spawning a child process,\navoiding leaked subprocesses when `stop` races with or precedes\n`get_process`.\n\nSigned-off-by: Rudi Grinberg <me@rgrinberg.com>",
+          "timestamp": "2026-12-20T19:21:19+08:00",
+          "tree_id": "f6c6d9851e65a567f2bb1feaee106e9c35d43842",
+          "url": "https://github.com/ocaml/dune/commit/e9ef28c67d1c3ed8bbebfd26ba15111083236a8d"
+        },
+        "date": 1797766490707,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic build time (cold, Linux)",
+            "value": 53.02097007024667,
+            "unit": "seconds"
+          },
+          {
+            "name": "synthetic build time (warm, Linux)",
+            "value": 0.44619801554,
             "unit": "seconds"
           }
         ]
