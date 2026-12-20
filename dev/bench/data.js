@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797785763956,
+  "lastUpdate": 1797786084493,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -525705,6 +525705,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic build time (warm, Linux)",
             "value": 0.44085334255333336,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "me@rgrinberg.com",
+            "name": "Rudi Grinberg",
+            "username": "rgrinberg"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "b00beee8e4ba987fdda05012adbf14aa7c1eb54d",
+          "message": "perf(stdune): avoid String.Map allocations in Conv.to_sexp (#18559)\n\nEliminates per-field `String.Map.singleton` and `String.Map.union`\nallocations when encoding records in `Stdune.Conv.to_sexp`:\n\n- Splits `to_sexp` into `value` and `fields` passes so `fields`\naccumulates `Sexp.List [ Atom name; v ]` entries directly into a list\ninstead of building and merging intermediate `String.Map.t` trees.\n- Sorts the accumulated field entries once at `Record`, preserving the\nexact alphabetical field order on the wire.\n- Replaces `List.find_map` in `Enum` with a direct recursive scan\n(avoiding `Some` allocation).\n\nOn a 200k small-record benchmark, minor allocations drop from **343 MB**\nto **199 MB** (-42%) and wall time from **165 ms** to **150 ms**.\n\nSigned-off-by: Rudi Grinberg <me@rgrinberg.com>",
+          "timestamp": "2026-12-21T00:44:42+08:00",
+          "tree_id": "ae80c227d226fbb2c2d65e29d69f47d3904019d6",
+          "url": "https://github.com/ocaml/dune/commit/b00beee8e4ba987fdda05012adbf14aa7c1eb54d"
+        },
+        "date": 1797786083351,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic build time (cold, Linux)",
+            "value": 62.09094965992667,
+            "unit": "seconds"
+          },
+          {
+            "name": "synthetic build time (warm, Linux)",
+            "value": 0.4868253755466667,
             "unit": "seconds"
           }
         ]
