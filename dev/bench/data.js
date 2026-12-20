@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797786797314,
+  "lastUpdate": 1797787440691,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -739881,6 +739881,35 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic watch build time (warm, Linux)",
             "value": 2.8134794543933332,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "me@rgrinberg.com",
+            "name": "Rudi Grinberg",
+            "username": "rgrinberg"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "acae8486d73bb68e3246164df692a7e6e18b39d3",
+          "message": "perf(stdune): avoid String.Map in Conv.Fields for small records (#18561)\n\nAvoids building and repeatedly rebalancing a `String.Map.t` when\ndecoding small records (<= 16 fields) in `Stdune.Conv.of_sexp`:\n\n- `Fields.of_sexp` validates `Sexp.List xs` in place (checking entry\nshape and duplicate keys without allocating) and stores `Small xs`\ndirectly when `len <= 16`, falling back to `Large (String.Map.t)` above\nthat threshold.\n- `Fields.optional` removes matching entries via a small linear scan,\nand `Fields.check_empty` sorts remaining entries only on the error path\nto preserve identical error payloads.\n- Adds a 17-field expect test in `otherlibs/stdune/test/conv_tests.ml`\ncovering the `Large` fallback path (round-trip, extra fields, and\nduplicate fields).\n\nOn a 200k small-record decode benchmark, `Conv.of_sexp` drops from\n**80.0 ms (350 MB minor)** to **41.9 ms (232 MB minor)** (~1.9× faster,\n-34% minor allocations).\n\nSigned-off-by: Rudi Grinberg <me@rgrinberg.com>",
+          "timestamp": "2026-12-21T01:07:14+08:00",
+          "tree_id": "add05eff1d296648ca7dcba886e62d15dac0b01b",
+          "url": "https://github.com/ocaml/dune/commit/acae8486d73bb68e3246164df692a7e6e18b39d3"
+        },
+        "date": 1797786958641,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic watch build time (warm, Linux)",
+            "value": 3.72937206236,
             "unit": "seconds"
           }
         ]
