@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797734618161,
+  "lastUpdate": 1797734904280,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -524719,6 +524719,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic build time (warm, Linux)",
             "value": 0.3185332620733334,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "me@rgrinberg.com",
+            "name": "Rudi Grinberg",
+            "username": "rgrinberg"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "0dcbf1255221d3b41884f4ccd2c490d6a0e3f16f",
+          "message": "refactor(ocaml-config): replace Vars.Getters functor with ~origin helpers and drop is_dev_version (#18458)\n\nThe local Getters instantiation for Makefile.config was unused because\nthe subsequent get_bool call still resolved to Ocamlc_config_getters.\nPass ~origin directly to Vars getters (reporting Origin.Makefile_config\nfor SUPPORTS_SHARED_LIBRARIES) and remove unused is_dev_version.\n\nSigned-off-by: Rudi Grinberg <me@rgrinberg.com>",
+          "timestamp": "2026-12-20T10:32:15+08:00",
+          "tree_id": "addf31aa2a933ae85ed08cb111b8d5a6cf3ca7bc",
+          "url": "https://github.com/ocaml/dune/commit/0dcbf1255221d3b41884f4ccd2c490d6a0e3f16f"
+        },
+        "date": 1797734902554,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic build time (cold, Linux)",
+            "value": 54.68226913081333,
+            "unit": "seconds"
+          },
+          {
+            "name": "synthetic build time (warm, Linux)",
+            "value": 0.4473565429133333,
             "unit": "seconds"
           }
         ]
