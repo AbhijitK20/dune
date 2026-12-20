@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797777685353,
+  "lastUpdate": 1797777901452,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -525501,6 +525501,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic build time (warm, Linux)",
             "value": 0.32812814696,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "me@rgrinberg.com",
+            "name": "Rudi Grinberg",
+            "username": "rgrinberg"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "bc72967cd1529cf63176e4f1fdff9b597e476186",
+          "message": "fix(cram): preserve runtest_alias across subsequent stanzas without it (#18514)\n\nWhen folding matching `(cram ...)` stanzas in `Cram_rules`, a subsequent\nstanza omitting `runtest_alias` reset the accumulated `runtest_alias`\nback to `None` instead of preserving the earlier value.\n\nFlips the repro test added in #18498.\n\nSigned-off-by: Rudi Grinberg <me@rgrinberg.com>",
+          "timestamp": "2026-12-20T22:34:09+08:00",
+          "tree_id": "0330ec29a40b157191189fb76b089e7c71b1078b",
+          "url": "https://github.com/ocaml/dune/commit/bc72967cd1529cf63176e4f1fdff9b597e476186"
+        },
+        "date": 1797777900004,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic build time (cold, Linux)",
+            "value": 41.29542597038667,
+            "unit": "seconds"
+          },
+          {
+            "name": "synthetic build time (warm, Linux)",
+            "value": 0.3381431079733333,
             "unit": "seconds"
           }
         ]
