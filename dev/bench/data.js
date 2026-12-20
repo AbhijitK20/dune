@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797783291640,
+  "lastUpdate": 1797783583802,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -525603,6 +525603,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic build time (warm, Linux)",
             "value": 0.40649178968,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "me@rgrinberg.com",
+            "name": "Rudi Grinberg",
+            "username": "rgrinberg"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "1da9ffff8e1a2743013b67bbd0be253a60ff8688",
+          "message": "perf(rpc): reset Io_buffer cursors when drained to empty (#18562)\n\nResets `pos_r` and `pos_w` to `0` in `Io_buffer.read` whenever the\nbuffer drains to empty (`pos_r = t.pos_w`).\n\nPreviously, draining a buffer left `pos_r = pos_w` at a high offset,\nshrinking `max_write_len` on the next `Unix.read` and causing\nunnecessary `Bytes.blit ~len:0` compactions in `maybe_resize_to_fit`.\nAdds a unit test in `test/expect-tests/csexp_rpc/io_buffer_tests.ml`.\n\nSigned-off-by: Rudi Grinberg <me@rgrinberg.com>",
+          "timestamp": "2026-12-21T00:03:01+08:00",
+          "tree_id": "e7c0f3ac05dd91cfd9b82bb6aef9a5112f847ba3",
+          "url": "https://github.com/ocaml/dune/commit/1da9ffff8e1a2743013b67bbd0be253a60ff8688"
+        },
+        "date": 1797783581817,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic build time (cold, Linux)",
+            "value": 55.74827279981333,
+            "unit": "seconds"
+          },
+          {
+            "name": "synthetic build time (warm, Linux)",
+            "value": 0.46901467654666673,
             "unit": "seconds"
           }
         ]
