@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797780284545,
+  "lastUpdate": 1797780545139,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -525569,6 +525569,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic build time (warm, Linux)",
             "value": 0.32151270538000004,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "me@rgrinberg.com",
+            "name": "Rudi Grinberg",
+            "username": "rgrinberg"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "581062a7ce16b77e10ec16e57bcd746ef1bf789f",
+          "message": "test(rpc): update rpc-list.t for job_output method (#18556)\n\nAdd the newly registered job_output (1) RPC request to the expected\noutput of\ntest/blackbox-tests/test-cases/core/watching/rpc-list.t.\n\nSigned-off-by: Rudi Grinberg <me@rgrinberg.com>",
+          "timestamp": "2026-12-20T23:17:04+08:00",
+          "tree_id": "c4ea1874a33da565a8a8f8b5b928138e5761577f",
+          "url": "https://github.com/ocaml/dune/commit/581062a7ce16b77e10ec16e57bcd746ef1bf789f"
+        },
+        "date": 1797780543630,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic build time (cold, Linux)",
+            "value": 49.543901229026666,
+            "unit": "seconds"
+          },
+          {
+            "name": "synthetic build time (warm, Linux)",
+            "value": 0.40649178968,
             "unit": "seconds"
           }
         ]
