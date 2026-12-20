@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797800009687,
+  "lastUpdate": 1797803450077,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -740322,6 +740322,35 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic watch build time (warm, Linux)",
             "value": 2.328434790253333,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "alizter@gmail.com",
+            "name": "Ali Caglayan",
+            "username": "Alizter"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "de99fa22d0649db75a0ae64bbf7528b019848ea2",
+          "message": "test(rule-plugins): cover duplicate definitions and project scope (#18583)\n\nCheck which definition Dune reports first for duplicate plugins, even\nwhen neither is invoked. Removing the outer project’s definition also\nverifies that its invocation cannot fall back to a nested project’s\nplugin.",
+          "timestamp": "2026-12-20T21:42:07Z",
+          "tree_id": "02c7c79e98c25db98560291a5db7915d6661efb9",
+          "url": "https://github.com/ocaml/dune/commit/de99fa22d0649db75a0ae64bbf7528b019848ea2"
+        },
+        "date": 1797803172619,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic watch build time (warm, Linux)",
+            "value": 2.5018914065266666,
             "unit": "seconds"
           }
         ]
