@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797777901452,
+  "lastUpdate": 1797778278558,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -739440,6 +739440,35 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic watch build time (warm, Linux)",
             "value": 2.5391004167199998,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "me@rgrinberg.com",
+            "name": "Rudi Grinberg",
+            "username": "rgrinberg"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "047f322016f4c7e919ef0f0d27eb26113d6469b7",
+          "message": "refactor(fiber): validate Throttle sizes, slot transitions, and running accounting (#18506)\n\n- Validate `size >= 0` in `Throttle.create`, `resize`, `Slot.create`,\nand `run`.\n- In `restart`, verify `waiter.slot.state` is `Waiting _` before\ntransitioning to `Acquired`.\n- Guard `t.running` decrements in `Slot.release` and `run` against\nunderflow.\n\nSigned-off-by: Rudi Grinberg <me@rgrinberg.com>",
+          "timestamp": "2026-12-20T22:36:34+08:00",
+          "tree_id": "6dcf23524c291e9257866f670f7998a81b658133",
+          "url": "https://github.com/ocaml/dune/commit/047f322016f4c7e919ef0f0d27eb26113d6469b7"
+        },
+        "date": 1797778018054,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic watch build time (warm, Linux)",
+            "value": 2.4278442533266666,
             "unit": "seconds"
           }
         ]
