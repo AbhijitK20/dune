@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797797400974,
+  "lastUpdate": 1797797726054,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -525875,6 +525875,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic build time (warm, Linux)",
             "value": 0.48272092755333335,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "anmonteiro@gmail.com",
+            "name": "Antonio Nuno Monteiro",
+            "username": "anmonteiro"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "0a9708c10fd313aa1fa90f05493004247e101d03",
+          "message": "test(rpc): initialize the session before closing the peer socket (#18581)\n\nIn the pipelined read test from #18553, configure the socket before\nclosing its peer. Otherwise macOS rejects `SO_NOSIGPIPE` with `EINVAL`.\n\n01a28468-7ddd-7b31-b372-06d9fa963812\n\nSigned-off-by: Antonio Nuno Monteiro <anmonteiro@gmail.com>",
+          "timestamp": "2026-12-20T11:56:54-08:00",
+          "tree_id": "539db303fd1f213f672878e93ab77eb68d077f32",
+          "url": "https://github.com/ocaml/dune/commit/0a9708c10fd313aa1fa90f05493004247e101d03"
+        },
+        "date": 1797797724907,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic build time (cold, Linux)",
+            "value": 63.070613372593336,
+            "unit": "seconds"
+          },
+          {
+            "name": "synthetic build time (warm, Linux)",
+            "value": 0.4701634308,
             "unit": "seconds"
           }
         ]
