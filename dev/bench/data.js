@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797767311158,
+  "lastUpdate": 1797776348769,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -739251,6 +739251,35 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic watch build time (warm, Linux)",
             "value": 3.02413532788,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "me@rgrinberg.com",
+            "name": "Rudi Grinberg",
+            "username": "rgrinberg"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "1c115be979d260a5a9365833158c1a42996b910f",
+          "message": "fix(test): avoid SIGTERM trap race in cancellable bash actions on macOS (#18548)\n\nDune invokes (bash ...) actions with bash -e -u -o pipefail -c and\ncancels\nthem by sending SIGTERM to the process group followed by SIGKILL after\n0.2s.\n\nIn the previous helper script:\ntrap \"touch '<cancelled>'; exit 0\" TERM; touch '<started>'; while true;\ndo sleep 1; done\n\nOn macOS (XNU), kill(-pgid, SIGTERM) signals newly forked children\nbefore the\nparent bash process. When sleep (or touch) exits with 143 before bash\nhandles\nits own SIGTERM, set -e aborts bash without running the TERM trap,\nleaving the\ntest waiting forever for the cancellation marker. Foreground sleep 1 can\nalso\ndefer the trap past the 0.2s SIGKILL grace period, and external touch\nforks in\nthe trap window.\n\nDisable errexit (set +e), create marker files via builtin redirection (:\n>),\nand wait on a backgrounded sleep (sleep ... & pid=$!; wait \"$pid\") so\nSIGTERM interrupts wait immediately and child-first termination never\naborts\nbash before running the trap.\n\nSigned-off-by: Rudi Grinberg <me@rgrinberg.com>",
+          "timestamp": "2026-12-20T22:10:49+08:00",
+          "tree_id": "c8fd9339f9def3eb79911ce5b15b797b8462b60f",
+          "url": "https://github.com/ocaml/dune/commit/1c115be979d260a5a9365833158c1a42996b910f"
+        },
+        "date": 1797776006508,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic watch build time (warm, Linux)",
+            "value": 2.3807848443866666,
             "unit": "seconds"
           }
         ]
