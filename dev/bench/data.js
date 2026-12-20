@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797763916109,
+  "lastUpdate": 1797764236014,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -525297,6 +525297,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic build time (warm, Linux)",
             "value": 0.41622553961333336,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "me@rgrinberg.com",
+            "name": "Rudi Grinberg",
+            "username": "rgrinberg"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "78a3342d79826c04953186bb5cd3f72fb2a95ff5",
+          "message": "chore(test): remove obsolete OCaml < 4.14 guards and redundant ppx_expect deps (#18546)\n\nTwo focused commits:\n1. Remove obsolete `>= 4.12.0` and `>= 4.13` `enabled_if` guards in\n`test/expect-tests/foreign_stubs/dune` and\n`otherlibs/dune-rpc-lwt/test/dune`.\n2. Remove redundant `ppx_expect.config`, `ppx_expect.config_types`,\n`ppx_inline_test.config`, and unused `base` deps across 9 test `dune`\nfiles.",
+          "timestamp": "2026-12-20T18:22:55+08:00",
+          "tree_id": "6e629a5db73f349e10572e41ec1ad16187fd9a94",
+          "url": "https://github.com/ocaml/dune/commit/78a3342d79826c04953186bb5cd3f72fb2a95ff5"
+        },
+        "date": 1797764234881,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic build time (cold, Linux)",
+            "value": 62.011841269546665,
+            "unit": "seconds"
+          },
+          {
+            "name": "synthetic build time (warm, Linux)",
+            "value": 0.48310017548666667,
             "unit": "seconds"
           }
         ]
