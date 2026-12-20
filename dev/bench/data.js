@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797759164382,
+  "lastUpdate": 1797759435764,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -525229,6 +525229,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic build time (warm, Linux)",
             "value": 0.44153899885333336,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "me@rgrinberg.com",
+            "name": "Rudi Grinberg",
+            "username": "rgrinberg"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "9a7e4d2ac4e87df1a0810b763e4364cce4ea2304",
+          "message": "test(lev): demonstrate pending callbacks running after a callback exception (#18512)\n\nAdd an expect test in `src/lev/test/lev_tests.ml` demonstrating that\nafter an OCaml callback raises inside `Lev.Loop.run`, remaining pending\ncallbacks in the same libev tick still execute before `ev_run` returns:\n\n- Two `Idle` watchers active in the same `Loop.run loop Once` tick: both\nrun even though the first raises.\n- `Periodic.Custom` whose reschedule callback raises during `Loop.run\nloop Once`: the watcher's main callback still runs afterwards.\n- Also records the expected `Cleanup` behavior during `Loop.destroy`\n(both cleanup watchers run even when the first raises).\n\nSigned-off-by: Rudi Grinberg <me@rgrinberg.com>",
+          "timestamp": "2026-12-20T17:21:39+08:00",
+          "tree_id": "a7ba20a4ad4c64a1806468df99eddaab71f96192",
+          "url": "https://github.com/ocaml/dune/commit/9a7e4d2ac4e87df1a0810b763e4364cce4ea2304"
+        },
+        "date": 1797759434085,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic build time (cold, Linux)",
+            "value": 51.944769707460004,
+            "unit": "seconds"
+          },
+          {
+            "name": "synthetic build time (warm, Linux)",
+            "value": 0.42372797702000004,
             "unit": "seconds"
           }
         ]
