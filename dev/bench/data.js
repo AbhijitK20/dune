@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797799098034,
+  "lastUpdate": 1797799289061,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -525943,6 +525943,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic build time (warm, Linux)",
             "value": 0.4346494288533334,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "anmonteiro@gmail.com",
+            "name": "Antonio Nuno Monteiro",
+            "username": "anmonteiro"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "d3c2471861f879234461f33e9750cb6cdbbcde81",
+          "message": "test(merlin): reproduce a stale mapping after switching copy# to an external source (#18463)\n\nReproduce the difference between incremental and clean Merlin lookups\nwhen `copy#` switches to an external source. Follows #18462.\n\n019ea5b2-acde-7141-bcbd-e3c833c8eefe\n\nSigned-off-by: Antonio Nuno Monteiro <anmonteiro@gmail.com>",
+          "timestamp": "2026-12-20T12:18:38-08:00",
+          "tree_id": "61d4ca7989721d52d2ac151bcdd7e386d8a0bcd1",
+          "url": "https://github.com/ocaml/dune/commit/d3c2471861f879234461f33e9750cb6cdbbcde81"
+        },
+        "date": 1797799288682,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic build time (cold, Linux)",
+            "value": 37.51446317302666,
+            "unit": "seconds"
+          },
+          {
+            "name": "synthetic build time (warm, Linux)",
+            "value": 0.33902621671333333,
             "unit": "seconds"
           }
         ]
