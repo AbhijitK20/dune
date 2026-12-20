@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797790290628,
+  "lastUpdate": 1797790484910,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -525807,6 +525807,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic build time (warm, Linux)",
             "value": 0.48385666938666666,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "anmonteiro@gmail.com",
+            "name": "Antonio Nuno Monteiro",
+            "username": "anmonteiro"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "dfd53051583971ef3c2636da7d12859659af94c5",
+          "message": "perf(compile): defer OCaml compiler action construction (#18472)\n\nRegister OCaml compilation targets up front and construct compiler\nactions only when Dune evaluates their rules. This avoids building\ncommands for unrequested targets.\n\nCovered by #17813, #17814, #17815 and #17816.\n\n019ffd87-afd6-7983-99f9-1a7139620b20\n\n---------\n\nSigned-off-by: Antonio Nuno Monteiro <anmonteiro@gmail.com>",
+          "timestamp": "2026-12-20T10:02:40-08:00",
+          "tree_id": "3a9a62ac9dd2a5df53cd10d2060fa7a2c4e6a97a",
+          "url": "https://github.com/ocaml/dune/commit/dfd53051583971ef3c2636da7d12859659af94c5"
+        },
+        "date": 1797790484513,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic build time (cold, Linux)",
+            "value": 36.961024055546666,
+            "unit": "seconds"
+          },
+          {
+            "name": "synthetic build time (warm, Linux)",
+            "value": 0.31360007417333335,
             "unit": "seconds"
           }
         ]
