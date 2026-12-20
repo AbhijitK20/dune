@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797743092078,
+  "lastUpdate": 1797744082440,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -738369,6 +738369,35 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic watch build time (warm, Linux)",
             "value": 2.6242776075333336,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "me@rgrinberg.com",
+            "name": "Rudi Grinberg",
+            "username": "rgrinberg"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "bfc26d0041515567bfc783d36bc18c12d66ff23c",
+          "message": "refactor(merlin): pass Compilation_context.t directly to Merlin.make (#18439)\n\nAll three callers already hold a Compilation_context.t and were\nforwarding 9 of Merlin.make's 13 arguments directly from it. Store\nparameters as Resolve.Memo.t in Unprocessed.config alongside\nrequires_compile and requires_hidden.\n\nSigned-off-by: Rudi Grinberg <me@rgrinberg.com>",
+          "timestamp": "2026-12-20T13:09:57+08:00",
+          "tree_id": "af36e3d6dd9bf43353190e220e537652ff53e013",
+          "url": "https://github.com/ocaml/dune/commit/bfc26d0041515567bfc783d36bc18c12d66ff23c"
+        },
+        "date": 1797743579954,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic watch build time (warm, Linux)",
+            "value": 3.1604503836933335,
             "unit": "seconds"
           }
         ]
