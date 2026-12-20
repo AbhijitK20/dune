@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797745136589,
+  "lastUpdate": 1797745409916,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -524991,6 +524991,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic build time (warm, Linux)",
             "value": 0.4357728463400001,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "me@rgrinberg.com",
+            "name": "Rudi Grinberg",
+            "username": "rgrinberg"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "8e7b9bc86944c8c40eb772442b64f017028220fd",
+          "message": "refactor(dune_rules): remove unused Install_entry_with_site.Entry_with_site (#18450)\n\nRemove the unused Entry_with_site submodule from\nInstall_entry_with_site.\n\nSigned-off-by: Rudi Grinberg <me@rgrinberg.com>",
+          "timestamp": "2026-12-20T13:30:16+08:00",
+          "tree_id": "103ad034d7f311687414c3b87cc3cba5fcd02b9b",
+          "url": "https://github.com/ocaml/dune/commit/8e7b9bc86944c8c40eb772442b64f017028220fd"
+        },
+        "date": 1797745408387,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic build time (cold, Linux)",
+            "value": 52.465683375173334,
+            "unit": "seconds"
+          },
+          {
+            "name": "synthetic build time (warm, Linux)",
+            "value": 0.4330484254266667,
             "unit": "seconds"
           }
         ]
