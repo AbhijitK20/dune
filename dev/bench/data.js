@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797737288498,
+  "lastUpdate": 1797737615027,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -524821,6 +524821,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic build time (warm, Linux)",
             "value": 0.4795312026333334,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "me@rgrinberg.com",
+            "name": "Rudi Grinberg",
+            "username": "rgrinberg"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "9e48ffa02a04730129238e53312a0de62f4e68c8",
+          "message": "refactor(dune-monitor): validate Monitor_state.set_connection transitions (#18433)\n\n- Reject `Connected -> Connected` transitions and negative `Waiting`\nattempts in `Monitor_state.set_connection`.\n- Clear live session state on any transition leaving `Connected` (both\n`Disconnected` and `Waiting`) instead of only `Disconnected`.\n- Update the two tests (`client_tests.ml` reconnect test and\n`view_tests.ml` randomized test) that previously issued `Connected ->\nConnected`.\n\nSigned-off-by: Rudi Grinberg <me@rgrinberg.com>",
+          "timestamp": "2026-12-20T11:07:11+08:00",
+          "tree_id": "0aa7fc00f84e21239f398e6d5251b9e4f95badcb",
+          "url": "https://github.com/ocaml/dune/commit/9e48ffa02a04730129238e53312a0de62f4e68c8"
+        },
+        "date": 1797737614010,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic build time (cold, Linux)",
+            "value": 63.06665350389333,
+            "unit": "seconds"
+          },
+          {
+            "name": "synthetic build time (warm, Linux)",
+            "value": 0.5047493863066668,
             "unit": "seconds"
           }
         ]
