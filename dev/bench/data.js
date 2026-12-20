@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797797726054,
+  "lastUpdate": 1797798309857,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -740133,6 +740133,35 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic watch build time (warm, Linux)",
             "value": 3.7518163514066667,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "anmonteiro@gmail.com",
+            "name": "Antonio Nuno Monteiro",
+            "username": "anmonteiro"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "9675c03d499fedc0010d1574eeaa4c4c1e9f9780",
+          "message": "perf(melange): defer compiler action construction (#18582)\n\nExtend #18472 to Melange. Defer `melc` lookup and compiler command\nconstruction while registering targets and interface copies up front.\nFlag invalidation is covered by #17831.\n\n019ffd87-afd6-7983-99f9-1a7139620b20\n\n---------\n\nSigned-off-by: Antonio Nuno Monteiro <anmonteiro@gmail.com>",
+          "timestamp": "2026-12-20T12:07:03-08:00",
+          "tree_id": "91da517530e45460477e619ea33450f0f9436612",
+          "url": "https://github.com/ocaml/dune/commit/9675c03d499fedc0010d1574eeaa4c4c1e9f9780"
+        },
+        "date": 1797797930067,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic watch build time (warm, Linux)",
+            "value": 3.0933901741466667,
             "unit": "seconds"
           }
         ]
