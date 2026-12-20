@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797808257173,
+  "lastUpdate": 1797808447268,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -526147,6 +526147,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic build time (warm, Linux)",
             "value": 0.4222202416133334,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "anmonteiro@gmail.com",
+            "name": "Antonio Nuno Monteiro",
+            "username": "anmonteiro"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "a20974025b1d8416b5d971f07a4da2caed9dfe34",
+          "message": "test(merlin): reproduce a stale mapping after overwriting a redirected file (#18468)\n\nShow that Merlin can pick the wrong source when `copy#` and redirection\nwrite the same file. Stacked on #18467.\n\n019ea5b2-acde-7141-bcbd-e3c833c8eefe\n\nSigned-off-by: Antonio Nuno Monteiro <anmonteiro@gmail.com>",
+          "timestamp": "2026-12-20T15:02:16-08:00",
+          "tree_id": "e392a56f175f530014cf13557ccbba445d4cfa9c",
+          "url": "https://github.com/ocaml/dune/commit/a20974025b1d8416b5d971f07a4da2caed9dfe34"
+        },
+        "date": 1797808446846,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic build time (cold, Linux)",
+            "value": 36.98398986083999,
+            "unit": "seconds"
+          },
+          {
+            "name": "synthetic build time (warm, Linux)",
+            "value": 0.33119148170000007,
             "unit": "seconds"
           }
         ]
