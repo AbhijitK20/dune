@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797790484910,
+  "lastUpdate": 1797796365679,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -740007,6 +740007,35 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic watch build time (warm, Linux)",
             "value": 2.4044673449733334,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "anmonteiro@gmail.com",
+            "name": "Antonio Nuno Monteiro",
+            "username": "anmonteiro"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "d6670ab55d03f741c668af43fb30de40825abd49",
+          "message": "test(merlin): reproduce missing copy# mappings during watch builds (#18465)\n\nShow that a successful watch build only publishes `copy#` mappings when\nDune exits.\n\n019ea5b2-acde-7141-bcbd-e3c833c8eefe\n\nSigned-off-by: Antonio Nuno Monteiro <anmonteiro@gmail.com>",
+          "timestamp": "2026-12-20T11:41:56-08:00",
+          "tree_id": "1bd1758614e5badaf429f6c4b69964710c550d08",
+          "url": "https://github.com/ocaml/dune/commit/d6670ab55d03f741c668af43fb30de40825abd49"
+        },
+        "date": 1797795881991,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic watch build time (warm, Linux)",
+            "value": 3.7279088763533337,
             "unit": "seconds"
           }
         ]
