@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797741511728,
+  "lastUpdate": 1797742149229,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -738243,6 +738243,35 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic watch build time (warm, Linux)",
             "value": 2.7409772388799998,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "me@rgrinberg.com",
+            "name": "Rudi Grinberg",
+            "username": "rgrinberg"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "f9872ccfea2b661b59b1c0311badb1db21cca9a5",
+          "message": "fix(lev): guard against loop use-after-free, double-destroy, and destroying while running (#18397)\n\nHarden `Lev.Loop.t` handles against lifetime bugs in `src/lev`:\n\n- Replace raw `struct ev_loop *` custom blocks with `struct lev_loop {\nstruct ev_loop *loop; uint64_t id; bool destroying; }` so\n`compare_loops`/`hash_loop` remain stable across `destroy`, and validate\nevery loop stub via `lev_loop_val`.\n- Reject double-destroy, use-after-destroy, destroying a loop while\nrunning (`ev_depth(loop) > 0`), and re-entering `Loop.destroy` or\n`Loop.default ()` while the default loop is being destroyed (e.g. from a\n`Cleanup` callback).\n- Root `v_loop` in `struct lev_watcher_meta` so watchers attached to a\ndestroyed loop detect the destroyed handle cleanly (preventing\nloop-pointer ABA and allowing active/cleanup watchers to be destroyed\nsafely after `Loop.destroy`).\n- Reject `Embed.start`/`Embed.sweep`/`Embed.create` when the embedded\nloop has been destroyed.\n- Add expect tests covering loop destroy-while-running, double-destroy,\nuse-after-destroy, cleanup-watcher lifecycle, hash/compare stability,\nand destroyed embedded loops.",
+          "timestamp": "2026-12-20T12:37:29+08:00",
+          "tree_id": "da6a9400be9347444f463d9a26a5d80ce6962dae",
+          "url": "https://github.com/ocaml/dune/commit/f9872ccfea2b661b59b1c0311badb1db21cca9a5"
+        },
+        "date": 1797741670285,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic watch build time (warm, Linux)",
+            "value": 3.736228433833333,
             "unit": "seconds"
           }
         ]
