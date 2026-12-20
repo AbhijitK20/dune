@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797764892790,
+  "lastUpdate": 1797765214051,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -525331,6 +525331,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic build time (warm, Linux)",
             "value": 0.48310017548666667,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "me@rgrinberg.com",
+            "name": "Rudi Grinberg",
+            "username": "rgrinberg"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "259dc69868d619df0515f5c982995e488956b4d1",
+          "message": "refactor(inotify): drop unused modify_event_selector and external mutex (#18537)\n\nBoth callers (`File_watcher` and `inotify_tests`) always pass\n`\\`Closed_writable_fd` and never rely on `Inotify` holding their mutex\nacross `emit_events` (which is called after unlocking). Allocate the\ninternal `watch_table` mutex inside `Inotify.create` and hardcode\n`S_Close_write`.\n\nSigned-off-by: Rudi Grinberg <me@rgrinberg.com>",
+          "timestamp": "2026-12-20T18:43:23+08:00",
+          "tree_id": "6bc64c0eb79bb504883083d5650c6f68905cc2c3",
+          "url": "https://github.com/ocaml/dune/commit/259dc69868d619df0515f5c982995e488956b4d1"
+        },
+        "date": 1797765212912,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic build time (cold, Linux)",
+            "value": 62.03697907675333,
+            "unit": "seconds"
+          },
+          {
+            "name": "synthetic build time (warm, Linux)",
+            "value": 0.4869748946266667,
             "unit": "seconds"
           }
         ]
