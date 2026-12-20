@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797757991723,
+  "lastUpdate": 1797758265227,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -525195,6 +525195,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic build time (warm, Linux)",
             "value": 0.4402312584733334,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "me@rgrinberg.com",
+            "name": "Rudi Grinberg",
+            "username": "rgrinberg"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "2e6a54e52038357c2c97c72b7d11d1a690dc51f5",
+          "message": "refactor(dune_pkg): validate Rev_store slice bounds and LMDB cache lifecycle (#18511)\n\n- In `Rev_store.content_of_files`, verify all `File.size` values are\nnon-negative and sum to `String.length out` before slicing, replacing\nthe bare `assert` and avoiding opaque `Invalid_argument \"String.sub\"`\nerrors.\n- Guard `Rev_store.Cache` and `Files_and_submodules` reads/writes\nagainst access after the `at_exit` hook closes the LMDB environment\n(keeping close idempotent).\n\nSigned-off-by: Rudi Grinberg <me@rgrinberg.com>",
+          "timestamp": "2026-12-20T17:04:27+08:00",
+          "tree_id": "993b08d3fa079ff082be93f9057c18d7bc2f0134",
+          "url": "https://github.com/ocaml/dune/commit/2e6a54e52038357c2c97c72b7d11d1a690dc51f5"
+        },
+        "date": 1797758263885,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic build time (cold, Linux)",
+            "value": 52.83743501086666,
+            "unit": "seconds"
+          },
+          {
+            "name": "synthetic build time (warm, Linux)",
+            "value": 0.44153899885333336,
             "unit": "seconds"
           }
         ]
