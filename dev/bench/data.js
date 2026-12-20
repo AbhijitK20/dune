@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797784094235,
+  "lastUpdate": 1797784299187,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -525637,6 +525637,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic build time (warm, Linux)",
             "value": 0.46901467654666673,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "me@rgrinberg.com",
+            "name": "Rudi Grinberg",
+            "username": "rgrinberg"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "1a70684d8b8e9fdd5ca9ec866c58a6c1c297c893",
+          "message": "perf(rpc): slice buffered atoms directly in Csexp_rpc.Session.read (#18558)\n\nSlices in-buffer atoms directly in `Csexp_rpc.Session.read` instead of\ncopying every atom through `Buffer.t`:\n\n- When `Io_buffer.length in_buf >= n`, reads the atom directly with\n`Bytes.sub_string` and skips `Buffer.t` entirely.\n- Allocates the fallback `Buffer.t` lazily only when an atom actually\nspans a buffer refill (avoiding `Buffer.create 16` on every\n`Session.read` call).\n\nOn a 40.1 MB / 700k-atom read benchmark, this drops `Session.read` from\n**80.3 ms (480 MB minor, 4.9 MB major)** to **60.3 ms (394 MB minor, 4.0\nMB major)** (~1.33× faster, -18% minor allocations).\n\nSigned-off-by: Rudi Grinberg <me@rgrinberg.com>",
+          "timestamp": "2026-12-21T00:05:05+08:00",
+          "tree_id": "ac8229fc9ba60b0227a8902705b9c83cc670465f",
+          "url": "https://github.com/ocaml/dune/commit/1a70684d8b8e9fdd5ca9ec866c58a6c1c297c893"
+        },
+        "date": 1797784298760,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic build time (cold, Linux)",
+            "value": 40.51117057703333,
+            "unit": "seconds"
+          },
+          {
+            "name": "synthetic build time (warm, Linux)",
+            "value": 0.37743984897333344,
             "unit": "seconds"
           }
         ]
