@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797777103989,
+  "lastUpdate": 1797777289835,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -525467,6 +525467,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic build time (warm, Linux)",
             "value": 0.37436771191333335,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "me@rgrinberg.com",
+            "name": "Rudi Grinberg",
+            "username": "rgrinberg"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "6e7531b5c46e7a1189bfcfdca49fd0fdbce2f3d4",
+          "message": "fix(rpc): display related diagnostics in CLI output and preserve paragraph breaks (#18551)\n\nPreserve and display related diagnostics across RPC CLI commands:\n\n- In `bin/rpc/rpc_common.ml`, print `related` messages alongside `main`\nin `wrap_build_outcome_exn` so forwarded watch-mode builds show related\nlocations (e.g. interface mismatch declarations).\n- In `bin/diagnostics.ml`, print each diagnostic's `related` entries in\n`dune diagnostics`.\n- In `src/dune_rpc_impl/diagnostics.ml`, format related messages with\n`User_message.pp_body` instead of `Pp.concat related.paragraphs` so\nparagraph breaks and hints are preserved.\n\nSigned-off-by: Rudi Grinberg <me@rgrinberg.com>",
+          "timestamp": "2026-12-20T22:22:25+08:00",
+          "tree_id": "5b4be6f2956f834550358b5eb1ca4b1d062dcd9e",
+          "url": "https://github.com/ocaml/dune/commit/6e7531b5c46e7a1189bfcfdca49fd0fdbce2f3d4"
+        },
+        "date": 1797777289459,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic build time (cold, Linux)",
+            "value": 36.31752367869999,
+            "unit": "seconds"
+          },
+          {
+            "name": "synthetic build time (warm, Linux)",
+            "value": 0.32812814696,
             "unit": "seconds"
           }
         ]
