@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797767054295,
+  "lastUpdate": 1797767311158,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -525399,6 +525399,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic build time (warm, Linux)",
             "value": 0.44619801554,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "me@rgrinberg.com",
+            "name": "Rudi Grinberg",
+            "username": "rgrinberg"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "b32379b8afcb6b5d1df61f5f3e130dccc2d92c62",
+          "message": "fix(lev): skip remaining callbacks in tick after an exception (#18516)\n\nFollow-up to #18512: once a callback raises inside `ev_run` (or\n`ev_embed_sweep`), skip invoking remaining pending OCaml callbacks in\nthe same libev tick until libev unwinds and re-raises the recorded\nexception.\n\n- Add `lev_exn_pending_break()` (`ctx != NULL && ctx->should_break &&\n(ctx->has_exn || ctx->invalid_arg != NULL)`) and return early at the top\nof `lev_io_cb`, `lev_watcher_cb`, `lev_child_cb`, and\n`lev_periodic_reschedule_cb`.\n- Keeps `should_break = false` for `ev_loop_destroy`, so all `Cleanup`\nwatchers still run during loop destruction even if one raises.\n- Updates the expect test from #18512 to verify only the first `Idle`\ncallback runs and the `Periodic.Custom` main callback does not run after\nits reschedule callback raises.\n\nSigned-off-by: Rudi Grinberg <me@rgrinberg.com>",
+          "timestamp": "2026-12-20T19:25:26+08:00",
+          "tree_id": "4c7a9c78babb1ef93a28840b4058ba1f5b81c6b0",
+          "url": "https://github.com/ocaml/dune/commit/b32379b8afcb6b5d1df61f5f3e130dccc2d92c62"
+        },
+        "date": 1797767308486,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic build time (cold, Linux)",
+            "value": 47.43939615943333,
+            "unit": "seconds"
+          },
+          {
+            "name": "synthetic build time (warm, Linux)",
+            "value": 0.4186427540066668,
             "unit": "seconds"
           }
         ]
