@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797786084493,
+  "lastUpdate": 1797786549904,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -739818,6 +739818,35 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic watch build time (warm, Linux)",
             "value": 3.7331027214066665,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "me@rgrinberg.com",
+            "name": "Rudi Grinberg",
+            "username": "rgrinberg"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "5c698db37a54ebe788f0c3659fcf29be1bdfc5f1",
+          "message": "refactor(stdune): simplify Path abs_root, mkdir_p, Prefix, and of_string_allow_outside_workspace (#18538)\n\n- Replace the manual `ref None` + `lazy` `abs_root`/`set_root` pair with\n`Fdecl.create External.to_dyn`.\n- Delete internal `Relative_to_source_root` and\n`Outside_build_dir.mkdir_p` helpers and implement `Path.mkdir_p`\ndirectly via `to_string`.\n- Avoid re-parsing relative paths in\n`Path.of_string_allow_outside_workspace`.\n- Move `Prefix` into `Path0.Local` directly, dropping the three unused\ncopies from `Local_gen`, `Source`, and `Build` in `path0.mli` and\n`Make_root`.",
+          "timestamp": "2026-12-21T00:50:45+08:00",
+          "tree_id": "8650a89d4f0eb2cfe9fe677e09dfa34210eb9726",
+          "url": "https://github.com/ocaml/dune/commit/5c698db37a54ebe788f0c3659fcf29be1bdfc5f1"
+        },
+        "date": 1797786252206,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic watch build time (warm, Linux)",
+            "value": 2.8134794543933332,
             "unit": "seconds"
           }
         ]
