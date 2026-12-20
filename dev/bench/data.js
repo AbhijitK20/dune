@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797722322248,
+  "lastUpdate": 1797725116018,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -737865,6 +737865,35 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic watch build time (warm, Linux)",
             "value": 3.82194004644,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "anmonteiro@gmail.com",
+            "name": "Antonio Nuno Monteiro",
+            "username": "anmonteiro"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "b4f3e7f954575d44d2714e491217bd5f223ccf28",
+          "message": "fix(merlin): forget .copy-db mappings overwritten by plain copies (#18462)\n\nDrop stale `.copy-db` mappings after a plain `copy` overwrites `copy#`,\nincluding across builds. Preserve earlier readers and skip database\nwrites for untracked destinations. Covers #18461, #17907 and #17908.\n\n019ea5b2-acde-7141-bcbd-e3c833c8eefe\n\n---------\n\nSigned-off-by: Antonio Nuno Monteiro <anmonteiro@gmail.com>",
+          "timestamp": "2026-12-19T15:59:00-08:00",
+          "tree_id": "b9dbf3003b0b0d57a1697f35a58ecd21328e95fd",
+          "url": "https://github.com/ocaml/dune/commit/b4f3e7f954575d44d2714e491217bd5f223ccf28"
+        },
+        "date": 1797724854296,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic watch build time (warm, Linux)",
+            "value": 2.496715265286667,
             "unit": "seconds"
           }
         ]
