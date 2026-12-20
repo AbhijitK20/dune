@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797804354777,
+  "lastUpdate": 1797804610558,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -526045,6 +526045,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic build time (warm, Linux)",
             "value": 0.36683973778000006,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "alizter@gmail.com",
+            "name": "Ali Caglayan",
+            "username": "Alizter"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "948bb89193dae83ae20dd6b3bcd502a8774da1a0",
+          "message": "test(pkg): cover .install destinations outside the section directory (#18590)\n\nInstall a file both in the package’s library directory and under\n`../other` using an opam `.install` file. Check that a dependent recipe\ncan read the second copy.",
+          "timestamp": "2026-12-20T21:42:42Z",
+          "tree_id": "d0b631d0c00b93f3ad84e1648e3c0b98d278ddf0",
+          "url": "https://github.com/ocaml/dune/commit/948bb89193dae83ae20dd6b3bcd502a8774da1a0"
+        },
+        "date": 1797804608892,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic build time (cold, Linux)",
+            "value": 48.78589551880666,
+            "unit": "seconds"
+          },
+          {
+            "name": "synthetic build time (warm, Linux)",
+            "value": 0.3962561033133334,
             "unit": "seconds"
           }
         ]
