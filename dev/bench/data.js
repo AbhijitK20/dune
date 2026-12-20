@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797746416377,
+  "lastUpdate": 1797747062012,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -738558,6 +738558,35 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic watch build time (warm, Linux)",
             "value": 3.35360920712,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "me@rgrinberg.com",
+            "name": "Rudi Grinberg",
+            "username": "rgrinberg"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "1836d6945103f43bf9b00f4e75079154642f94ec",
+          "message": "refactor(jsoo): simplify build_exe and Config flag parsing (#18358)\n\nTwo small cleanups in `src/dune_rules/jsoo/jsoo_rules.ml`:\n\n- Dispatch `build_exe` directly on `standalone_runtime` (`Some _` =\n`Separate_compilation`, `None` = `Whole_program`), dropping the\nredundant `compilation_mode` lookup and unreachable per-executable\nruntime fallback.\n- Factor a shared `next_flag` helper in `Config` for `--enable`,\n`--disable`, `--effects`, and `--toplevel` across `config_of_flags` and\n`remove_config_flags`, removing four `assert false` branches.",
+          "timestamp": "2026-12-20T13:58:32+08:00",
+          "tree_id": "5eeef188ba4c94ba580184432d4551d816640465",
+          "url": "https://github.com/ocaml/dune/commit/1836d6945103f43bf9b00f4e75079154642f94ec"
+        },
+        "date": 1797746579549,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic watch build time (warm, Linux)",
+            "value": 3.7363650585533335,
             "unit": "seconds"
           }
         ]
