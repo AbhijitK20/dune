@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797805721801,
+  "lastUpdate": 1797806043440,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -526079,6 +526079,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic build time (warm, Linux)",
             "value": 0.3962561033133334,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "alizter@gmail.com",
+            "name": "Ali Caglayan",
+            "username": "Alizter"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "e4262b47dafad7b724108e00cce2a8779916fffa",
+          "message": "test(pkg): ignore unreadable overlays in unselected lock directories (#18588)\n\nMake an overlay file in an unselected lock directory unreadable. Check\nthat the selected package builds and picks up edits to its own overlay.",
+          "timestamp": "2026-12-20T22:18:06Z",
+          "tree_id": "3bb91476fad1fa564e166e3033e0d3f7e322a1ca",
+          "url": "https://github.com/ocaml/dune/commit/e4262b47dafad7b724108e00cce2a8779916fffa"
+        },
+        "date": 1797806042249,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic build time (cold, Linux)",
+            "value": 62.25598521378,
+            "unit": "seconds"
+          },
+          {
+            "name": "synthetic build time (warm, Linux)",
+            "value": 0.4746701342933333,
             "unit": "seconds"
           }
         ]
