@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797808447268,
+  "lastUpdate": 1797810938484,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -740637,6 +740637,35 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic watch build time (warm, Linux)",
             "value": 2.3576392797600003,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "alizter@gmail.com",
+            "name": "Ali Caglayan",
+            "username": "Alizter"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "adcf7d1e4adc9dd6b69e64c2f748bb137250e7b9",
+          "message": "test(pkg): link a compiler library shared by two locked packages (#18589)\n\nBuild and run an executable that depends on two locked packages whose\nMETA files both require `str`. The executable should link against a\nsingle copy of the compiler library.",
+          "timestamp": "2026-12-20T23:46:36Z",
+          "tree_id": "3a6b5a4540dcbfb0f235c3c6d5a857f3d78ec441",
+          "url": "https://github.com/ocaml/dune/commit/adcf7d1e4adc9dd6b69e64c2f748bb137250e7b9"
+        },
+        "date": 1797810593634,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic watch build time (warm, Linux)",
+            "value": 2.5948102934066664,
             "unit": "seconds"
           }
         ]
