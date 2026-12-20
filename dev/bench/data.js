@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797750263636,
+  "lastUpdate": 1797750990616,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -738747,6 +738747,35 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic watch build time (warm, Linux)",
             "value": 3.055944673953333,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "me@rgrinberg.com",
+            "name": "Rudi Grinberg",
+            "username": "rgrinberg"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "17178b9097c0611e8dc2c6a68b63178d4ad40a91",
+          "message": "test(cram): reproduce later stanza resetting runtest_alias (#18498)\n\nReproduces a bug where a subsequent `(cram ...)` stanza omitting\n`runtest_alias` resets an earlier matching stanza's `runtest_alias`\nsetting back to `None`, both running the test under `@runtest` and\nfailing to report a duplicate `runtest_alias` definition in a third\nstanza.\n\nThe fix will follow in a separate PR once this test is merged.\n\nSigned-off-by: Rudi Grinberg <me@rgrinberg.com>",
+          "timestamp": "2026-12-20T14:54:47+08:00",
+          "tree_id": "47da7d18a0970cf71dd8a90444043acb849149a2",
+          "url": "https://github.com/ocaml/dune/commit/17178b9097c0611e8dc2c6a68b63178d4ad40a91"
+        },
+        "date": 1797750492917,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic watch build time (warm, Linux)",
+            "value": 3.1580909792533336,
             "unit": "seconds"
           }
         ]
