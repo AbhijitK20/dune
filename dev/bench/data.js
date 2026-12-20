@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797742470191,
+  "lastUpdate": 1797742871709,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -738306,6 +738306,35 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic watch build time (warm, Linux)",
             "value": 3.736228433833333,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "me@rgrinberg.com",
+            "name": "Rudi Grinberg",
+            "username": "rgrinberg"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "84255b2015a4118b41978e035b7950c3a9b27e3f",
+          "message": "refactor(dune_rules): simplify Dep_conf_eval.unnamed and avoid double Package_db lookups (#18474)\n\nReuse named_paths_builder in Dep_conf_eval.unnamed so each dependency is\nexpanded once (instead of calling dep expander x twice per item),\nextract package_of_found so combined_package_deps_builder reuses its\nalready-fetched Package_db results, and drop the dead Option.value in\nunnamed_get_paths.\n\nSigned-off-by: Rudi Grinberg <me@rgrinberg.com>",
+          "timestamp": "2026-12-20T12:52:32+08:00",
+          "tree_id": "e7476ec8b112f7adb8322e68e87c7a573169ccef",
+          "url": "https://github.com/ocaml/dune/commit/84255b2015a4118b41978e035b7950c3a9b27e3f"
+        },
+        "date": 1797742601129,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic watch build time (warm, Linux)",
+            "value": 2.6242776075333336,
             "unit": "seconds"
           }
         ]
