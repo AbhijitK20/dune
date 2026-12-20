@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797741281457,
+  "lastUpdate": 1797741511728,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -524855,6 +524855,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic build time (warm, Linux)",
             "value": 0.5047493863066668,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "me@rgrinberg.com",
+            "name": "Rudi Grinberg",
+            "username": "rgrinberg"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "25d203d74e2179d1b925dfb8e1a5a6b3457faae8",
+          "message": "refactor(describe): simplify describe pp (#18423)\n\nDrop the unreachable Error branch from get_pped_file, pass the already\nlooked-up dialect and ml_kind to execute_pp_action instead of resolving\nthem twice, and use Targets.Validated.file directly.\n\nSigned-off-by: Rudi Grinberg <me@rgrinberg.com>",
+          "timestamp": "2026-12-20T12:27:52+08:00",
+          "tree_id": "15faef8158e49883184934f839872efaf6c5c661",
+          "url": "https://github.com/ocaml/dune/commit/25d203d74e2179d1b925dfb8e1a5a6b3457faae8"
+        },
+        "date": 1797741510377,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic build time (cold, Linux)",
+            "value": 43.892557082,
+            "unit": "seconds"
+          },
+          {
+            "name": "synthetic build time (warm, Linux)",
+            "value": 0.3820771660266667,
             "unit": "seconds"
           }
         ]
