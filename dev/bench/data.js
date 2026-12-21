@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797890221050,
+  "lastUpdate": 1797890546295,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -526997,6 +526997,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic build time (warm, Linux)",
             "value": 0.5054856294733333,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "alizter@gmail.com",
+            "name": "Ali Caglayan",
+            "username": "Alizter"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "7010f66556e914b2caab6aca10124bb08f9ceb69",
+          "message": "test(pkg): compare locked and workspace executable versions (#18648)\n\nUse `dune-build-info` to compare a promoted executable's Git tag with\nthe version reported by a locked executable. Also check the result\nwithout a source version and with a `%%VERSION%%` watermark.",
+          "timestamp": "2026-12-21T21:35:02Z",
+          "tree_id": "b2cd898b85a8bb7cbada2257451659cd92e48453",
+          "url": "https://github.com/ocaml/dune/commit/7010f66556e914b2caab6aca10124bb08f9ceb69"
+        },
+        "date": 1797890545100,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic build time (cold, Linux)",
+            "value": 63.05237781899999,
+            "unit": "seconds"
+          },
+          {
+            "name": "synthetic build time (warm, Linux)",
+            "value": 0.4918316510066667,
             "unit": "seconds"
           }
         ]
