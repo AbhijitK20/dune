@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797819595587,
+  "lastUpdate": 1797819913757,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -526351,6 +526351,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic build time (warm, Linux)",
             "value": 0.36157455989333337,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "me@rgrinberg.com",
+            "name": "Rudi Grinberg",
+            "username": "rgrinberg"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "6d9553b9baaec4afd727e46d4208a7172d03328a",
+          "message": "refactor(dune_cache): return Path.t directly from Layout.file_path and metadata_path (#18595)\n\nEvery caller of `Layout.file_path`, `Layout.metadata_path`, and\n`Layout.Versioned.file_path` immediately forced the returned `Lazy.t`.\nReturn `Path.t` directly instead of allocating a `Lazy.t` per call.\n\nSigned-off-by: Rudi Grinberg <me@rgrinberg.com>",
+          "timestamp": "2026-12-21T10:05:23+08:00",
+          "tree_id": "3ac8469bb97c91e013efcc904de9c16f1a835116",
+          "url": "https://github.com/ocaml/dune/commit/6d9553b9baaec4afd727e46d4208a7172d03328a"
+        },
+        "date": 1797819912787,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic build time (cold, Linux)",
+            "value": 61.693917986326674,
+            "unit": "seconds"
+          },
+          {
+            "name": "synthetic build time (warm, Linux)",
+            "value": 0.46102225058000007,
             "unit": "seconds"
           }
         ]
