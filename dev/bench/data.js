@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797818726026,
+  "lastUpdate": 1797818946472,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -526317,6 +526317,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic build time (warm, Linux)",
             "value": 0.41519802158,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "me@rgrinberg.com",
+            "name": "Rudi Grinberg",
+            "username": "rgrinberg"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "3dd6d6bdd1d312649b8dd312118ef2a581e9bcde",
+          "message": "fix(dune_engine): attach structured locations to rule conflict diagnostics (#18572)\n\nIn `Load_rules.report_rule_conflict`, populate `~compound` with\nstructured `From_dune_file` locations (and a `related` entry when both\nconflicting rules come from `dune` files) so RPC diagnostic subscribers\ncan attach rule-conflict diagnostics directly to the offending `dune`\nstanzas while keeping batch CLI output unchanged.\n\nSigned-off-by: Rudi Grinberg <me@rgrinberg.com>",
+          "timestamp": "2026-12-21T09:51:04+08:00",
+          "tree_id": "ccfdfe68b260661fa7bf6c66671a0b5123e0da3b",
+          "url": "https://github.com/ocaml/dune/commit/3dd6d6bdd1d312649b8dd312118ef2a581e9bcde"
+        },
+        "date": 1797818945112,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic build time (cold, Linux)",
+            "value": 42.532307752793336,
+            "unit": "seconds"
+          },
+          {
+            "name": "synthetic build time (warm, Linux)",
+            "value": 0.36157455989333337,
             "unit": "seconds"
           }
         ]
