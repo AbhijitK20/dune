@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797818050353,
+  "lastUpdate": 1797818318465,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -526283,6 +526283,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic build time (warm, Linux)",
             "value": 0.4040887356,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "me@rgrinberg.com",
+            "name": "Rudi Grinberg",
+            "username": "rgrinberg"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "13c1f7de3b34827061f79c793d16095a972e631b",
+          "message": "perf(dune-rpc-lwt): replace Lwt_stream.iter_p with tail-recursive parallel_iter (#18591)\n\nReplaces `Lwt_stream.from` + `Lwt_stream.iter_p` in\n`Dune_rpc_lwt.V1.Fiber.parallel_iter` with a direct tail-recursive loop\ntracked by a `pending` counter.\n\n`Lwt_stream.iter_p` recurses non-tail-recursively while keeping every\nconsumed stream node (`Some x`) and handler promise live on the stack\nuntil the stream suspends or ends. On buffered packet bursts, this\nretains all parsed packets simultaneously (causing large major-heap\nspikes and risking stack overflow) and chains per-packet promises onto\nthe outer promise.\n\n- Tail-calls directly when `ls ()` returns an already-resolved promise,\nkeeping stack and live memory `O(in-flight)` instead of `O(burst)`.\n- Rejects immediately on the first synchronous or asynchronous exception\nfrom `f` or `ls` without hanging on a blocked producer, and waits for\nall in-flight handlers before resolving on `None`.\n- Adds expect tests for 200k-item synchronous bursts, concurrent async\nhandlers, and fail-fast error propagation.\n\nBenchmark (medians of 3 runs):\n- 2,000 large notifications over Unix socketpair (40.2 MB / 700k atoms,\n64 KiB buffer): **45.5 ms -> 22.3 ms** (**2.04× faster**), major alloc\n**74.7 MB -> 3.7 MB** (−95%)\n- Same with 4 KiB buffer: **53.5 ms -> 25.7 ms** (**2.08× faster**),\nmajor alloc **74.6 MB -> 4.1 MB** (−95%)\n- 50k synchronous items (`Fiber.parallel_iter`): **5.1 ms -> 0.5 ms**\n(**10.2× faster**), minor **32.0 MB -> 2.0 MB** (−94%), major **1.8 MB\n-> 0.0 MB**\n\nSigned-off-by: Rudi Grinberg <me@rgrinberg.com>",
+          "timestamp": "2026-12-21T09:45:38+08:00",
+          "tree_id": "bd950e6e324df83619e657f7f5c0d6d5561b7bd9",
+          "url": "https://github.com/ocaml/dune/commit/13c1f7de3b34827061f79c793d16095a972e631b"
+        },
+        "date": 1797818316988,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic build time (cold, Linux)",
+            "value": 51.28249036146667,
+            "unit": "seconds"
+          },
+          {
+            "name": "synthetic build time (warm, Linux)",
+            "value": 0.41519802158,
             "unit": "seconds"
           }
         ]
