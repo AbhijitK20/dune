@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797873909082,
+  "lastUpdate": 1797874230822,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -526793,6 +526793,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic build time (warm, Linux)",
             "value": 0.32458995851333333,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "me@rgrinberg.com",
+            "name": "Rudi Grinberg",
+            "username": "rgrinberg"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "64b7efa344834725f8769a8ec4d9c5f731bc353f",
+          "message": "refactor(action_exec): make Action_exec.input.targets non-optional (#18651)\n\nBoth callers (`Build_system` and `bin/describe/describe_pp.ml`) always\nsupply validated targets, and the Jane Street actions that previously\npassed `None` no longer exist. Tighten `Action_exec.input.targets` from\n`Targets.Validated.t option` to `Targets.Validated.t`.\n\nSigned-off-by: Rudi Grinberg <me@rgrinberg.com>",
+          "timestamp": "2026-12-22T00:48:53+08:00",
+          "tree_id": "0ca4010ff4f7e8cf772318d498bab6b2a2b3e870",
+          "url": "https://github.com/ocaml/dune/commit/64b7efa344834725f8769a8ec4d9c5f731bc353f"
+        },
+        "date": 1797874229659,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic build time (cold, Linux)",
+            "value": 62.42129861295333,
+            "unit": "seconds"
+          },
+          {
+            "name": "synthetic build time (warm, Linux)",
+            "value": 0.4805274945133334,
             "unit": "seconds"
           }
         ]
