@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797865444649,
+  "lastUpdate": 1797866312279,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -741519,6 +741519,35 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic watch build time (warm, Linux)",
             "value": 3.7261112689666667,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "me@rgrinberg.com",
+            "name": "Rudi Grinberg",
+            "username": "rgrinberg"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "1c3e98bc79e8eaa506cec3c50cce4e5414694f73",
+          "message": "test: split shard-only helpers out of global setup-script.sh (#18608)\n\nSplit shard-only helpers out of global\n`test/blackbox-tests/setup-script.sh` into per-shard `helpers.sh` files\n(matching existing `test-cases/melange/helpers.sh`), one commit per\nshard:\n\n- `core`: 57 helpers into `test-cases/core/helpers.sh` (watch/RPC\nhelpers shared with `otherlibs/dune-monitor/test/` remain in global\n`setup-script.sh`)\n- `menhir`: 3 helpers into `test-cases/menhir/helpers.sh`\n- `oxcaml`: 5 helpers into `test-cases/oxcaml/helpers.sh`\n- `odoc`: 1 helper into `test-cases/odoc/helpers.sh`\n- `rocq`: 2 helpers into `test-cases/rocq/helpers.sh`\n- `cinaps`: 1 helper into `test-cases/cinaps/helpers.sh`\n- `mdx`: 1 helper into `test-cases/mdx/helpers.sh`\n\nReduces global `setup-script.sh` from 1,424 to 392 lines so editing a\nshard-specific helper only invalidates that shard's cram tests. Each\nshard wires its `helpers.sh` via `(cram (applies_to :whole_subtree)\n(setup_scripts helpers.sh))` and `(plugin.dune_rules check-sh\nhelpers.sh)`.",
+          "timestamp": "2026-12-21T23:11:40+08:00",
+          "tree_id": "0f72cd60e5b2467f666666ac25432e5eabedbf8b",
+          "url": "https://github.com/ocaml/dune/commit/1c3e98bc79e8eaa506cec3c50cce4e5414694f73"
+        },
+        "date": 1797866025090,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic watch build time (warm, Linux)",
+            "value": 2.654816609386667,
             "unit": "seconds"
           }
         ]
