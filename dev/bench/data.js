@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797831207673,
+  "lastUpdate": 1797831497277,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -526487,6 +526487,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic build time (warm, Linux)",
             "value": 0.4232564242666667,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "me@rgrinberg.com",
+            "name": "Rudi Grinberg",
+            "username": "rgrinberg"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "33df605c58dadfb2efb997912427fa7ee50c9b47",
+          "message": "build: generalize shellcheck rule plugin to dune_rules (#18567)\n\nGeneralize `plugin/shellcheck` into a repository-wide\n`plugin/dune_rules`\nrule plugin (`plugin.dune_rules`, enabled in the `dev` profile) and use\nit\nto remove repetitive stanzas across Dune's own `dune` files:\n\n- `check-sh`: generates both `bash -n` syntax checks and `shellcheck`\nrules\n  across all 15 existing shell-script `dune` files.\n- `opam-templates`: generates the 18 `*.opam.template` copy rules in\n  `opam/dune`.\n- `github-workflows`: generates the `update_version.exe` + `diff` rule\npairs\n  in `.github/workflows/dune`.\n- `empty-mli`: generates the empty `.mli` rules in\n  `test/expect-tests/dune_rpc/dune`.\n- `cram-packages`, `cram-windows`, `cram-c-library`: simplifies\nrepetitive\ntransitive workspace package lists, Windows-only cram stanzas, and\nctypes\n  C fixture library rules under `test/blackbox-tests/test-cases/`.\n- `bench-mains`: generates the four `*_bench_main` runner executables in\n  `bench/micro/dune`.",
+          "timestamp": "2026-12-21T13:24:02+08:00",
+          "tree_id": "f1ae6da71775161799dcde8c9de8b682e7a3016b",
+          "url": "https://github.com/ocaml/dune/commit/33df605c58dadfb2efb997912427fa7ee50c9b47"
+        },
+        "date": 1797831495838,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic build time (cold, Linux)",
+            "value": 55.69304679759333,
+            "unit": "seconds"
+          },
+          {
+            "name": "synthetic build time (warm, Linux)",
+            "value": 0.44180922100000003,
             "unit": "seconds"
           }
         ]
