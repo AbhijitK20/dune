@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797869662888,
+  "lastUpdate": 1797869976707,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -526725,6 +526725,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic build time (warm, Linux)",
             "value": 0.36499075134666664,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "me@rgrinberg.com",
+            "name": "Rudi Grinberg",
+            "username": "rgrinberg"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "15ff69ece68f0788675e55916a6665a736f07976",
+          "message": "refactor(dune_rules): drop redundant Memo.Lazy wrappers in Context.Group and use Memo.create_rec (#18478)\n\nContext.create is synchronous (all expensive fields are already lazy),\nso wrapping native and target contexts in Memo.Lazy.t deferred nothing.\nAlso replace the recursive Instantiate module with Memo.create_rec.",
+          "timestamp": "2026-12-21T23:58:50+08:00",
+          "tree_id": "560e3dd1102e5fa4fd26358318fd618b07239438",
+          "url": "https://github.com/ocaml/dune/commit/15ff69ece68f0788675e55916a6665a736f07976"
+        },
+        "date": 1797869975613,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic build time (cold, Linux)",
+            "value": 60.63775203738667,
+            "unit": "seconds"
+          },
+          {
+            "name": "synthetic build time (warm, Linux)",
+            "value": 0.4551003172933334,
             "unit": "seconds"
           }
         ]
