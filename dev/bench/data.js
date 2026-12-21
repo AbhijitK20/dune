@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797825975618,
+  "lastUpdate": 1797826251173,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -526453,6 +526453,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic build time (warm, Linux)",
             "value": 0.4426247556200001,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "me@rgrinberg.com",
+            "name": "Rudi Grinberg",
+            "username": "rgrinberg"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "cefd88b815fad8d262a9b3c5167ed2d1fc7bd521",
+          "message": "refactor(pkg_rules): remove redundant work in Substitute, Install_action, and build_rule (#18569)\n\n- Reuse `Variable.value_repr` in `Substitute.Spec` (bumping\n`Substitute.Spec.version` to 5).\n- Drop the redundant `Path.Map.of_list_multi` round-trip in\n`Install_action.Spec.action`.\n- Avoid calling `Action_expander.install_command` twice in `build_rule`.\n\n---------\n\nSigned-off-by: Rudi Grinberg <me@rgrinberg.com>",
+          "timestamp": "2026-12-21T11:46:06+08:00",
+          "tree_id": "02296d7394a7b73eb8b0c5a5451f319600603a4a",
+          "url": "https://github.com/ocaml/dune/commit/cefd88b815fad8d262a9b3c5167ed2d1fc7bd521"
+        },
+        "date": 1797826249478,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic build time (cold, Linux)",
+            "value": 52.74491972446,
+            "unit": "seconds"
+          },
+          {
+            "name": "synthetic build time (warm, Linux)",
+            "value": 0.4232564242666667,
             "unit": "seconds"
           }
         ]
