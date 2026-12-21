@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797869976707,
+  "lastUpdate": 1797871616820,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -741708,6 +741708,35 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic watch build time (warm, Linux)",
             "value": 3.7580218566199997,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "alizter@gmail.com",
+            "name": "Ali Caglayan",
+            "username": "Alizter"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "11b0f7e8784d532bf6586ff4034b809ed4928d1a",
+          "message": "test(core): report a dangling dune file symlink (#18622)\n\nRecord the diagnostic from `dune build` when a subdirectory's `dune`\nfile is a symlink to a missing file.",
+          "timestamp": "2026-12-21T16:23:57Z",
+          "tree_id": "1cb0cdc2f74b5484eec72b88b0ecb039184b5ac9",
+          "url": "https://github.com/ocaml/dune/commit/11b0f7e8784d532bf6586ff4034b809ed4928d1a"
+        },
+        "date": 1797871337763,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic watch build time (warm, Linux)",
+            "value": 2.609607909033334,
             "unit": "seconds"
           }
         ]
