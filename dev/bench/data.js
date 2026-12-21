@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797876911550,
+  "lastUpdate": 1797885269710,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -741960,6 +741960,35 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic watch build time (warm, Linux)",
             "value": 3.0720749005866668,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "alizter@gmail.com",
+            "name": "Ali Caglayan",
+            "username": "Alizter"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "84d5fe0555a61448439aba40599385ac1aa3c552",
+          "message": "test(pkg): resolve lib and libexec files in host and target contexts (#18655)\n\nCheck which context supplies `%{lib:...}` and `%{libexec:...}` for\nworkspace and locked libraries. Also cover how projects using Dune\nlanguage 3.13 resolve programs by name.",
+          "timestamp": "2026-12-21T20:27:05Z",
+          "tree_id": "af849770014c25f4ee3d83b5b6382b16c3e5ff5a",
+          "url": "https://github.com/ocaml/dune/commit/84d5fe0555a61448439aba40599385ac1aa3c552"
+        },
+        "date": 1797884986172,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic watch build time (warm, Linux)",
+            "value": 2.6893029486133333,
             "unit": "seconds"
           }
         ]
