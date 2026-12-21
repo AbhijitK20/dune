@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797864160301,
+  "lastUpdate": 1797864483407,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -526589,6 +526589,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic build time (warm, Linux)",
             "value": 0.49674110714666675,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "me@rgrinberg.com",
+            "name": "Rudi Grinberg",
+            "username": "rgrinberg"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "93dc6e25c031b313eb225c6a31f21ba2a0b1df83",
+          "message": "refactor(dune_pkg): unify Source_backend with Mount.backend (#18597)\n\n`Source_backend.t` was only used by `Opam_repo` and duplicated\n`Mount.backend` (`Path of Path.t | Git of Rev_store.At_rev.t`). Use\n`Mount.backend` directly and delete\n`src/dune_pkg/source_backend.{ml,mli}`.\n\nSigned-off-by: Rudi Grinberg <me@rgrinberg.com>",
+          "timestamp": "2026-12-21T22:23:49+08:00",
+          "tree_id": "90dd5711f75a690d2e66dccaca96ea8a18a4db57",
+          "url": "https://github.com/ocaml/dune/commit/93dc6e25c031b313eb225c6a31f21ba2a0b1df83"
+        },
+        "date": 1797864482250,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic build time (cold, Linux)",
+            "value": 62.76492250470667,
+            "unit": "seconds"
+          },
+          {
+            "name": "synthetic build time (warm, Linux)",
+            "value": 0.48593007325333337,
             "unit": "seconds"
           }
         ]
