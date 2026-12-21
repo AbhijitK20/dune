@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797863170743,
+  "lastUpdate": 1797863494562,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -526555,6 +526555,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic build time (warm, Linux)",
             "value": 0.44961636979333336,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "me@rgrinberg.com",
+            "name": "Rudi Grinberg",
+            "username": "rgrinberg"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "55ee3650170098ce376599df50c9d682b1d9aaac",
+          "message": "refactor(rpc): allocate split-atom Buffer directly in Csexp_rpc.Session.read (#18599)\n\nRemoves `buf = ref None` and `get_buf ()` from `Csexp_rpc.Session.read`,\nallocating `Buffer.create (Int.min n 65536)` directly on the rare\nsplit-atom slow path.\n\nThis avoids allocating a `ref` cell and closure on every packet read\nwhile keeping a 64 KiB initial-size cap so bogus huge length prefixes\ncannot trigger OOM.\n\nSigned-off-by: Rudi Grinberg <me@rgrinberg.com>",
+          "timestamp": "2026-12-21T22:15:10+08:00",
+          "tree_id": "278c008898ea531180fd1e6196fb8a389f5fb2a0",
+          "url": "https://github.com/ocaml/dune/commit/55ee3650170098ce376599df50c9d682b1d9aaac"
+        },
+        "date": 1797863493368,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic build time (cold, Linux)",
+            "value": 62.77514568347334,
+            "unit": "seconds"
+          },
+          {
+            "name": "synthetic build time (warm, Linux)",
+            "value": 0.49674110714666675,
             "unit": "seconds"
           }
         ]
