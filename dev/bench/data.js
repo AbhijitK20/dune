@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797825028342,
+  "lastUpdate": 1797825305429,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -526419,6 +526419,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic build time (warm, Linux)",
             "value": 0.31926480664000007,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "me@rgrinberg.com",
+            "name": "Rudi Grinberg",
+            "username": "rgrinberg"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "931ba2f805a783ed7a5a293e66727621388e7927",
+          "message": "perf(dune-rpc-lwt): use Lwt.try_bind in Fiber.collect_errors (#18609)\n\nReplace `Lwt.catch (fun () -> f () |> Lwt.map (fun x -> Ok x))` with\n`Lwt.try_bind f Lwt.return_ok` in `Fiber.collect_errors` to avoid\nallocating an intermediate wrapper closure and `Lwt.map` promise.\n\nSigned-off-by: Rudi Grinberg <me@rgrinberg.com>",
+          "timestamp": "2026-12-21T11:41:53+08:00",
+          "tree_id": "ae4f4169afae050e758758f698cd78228e246eb4",
+          "url": "https://github.com/ocaml/dune/commit/931ba2f805a783ed7a5a293e66727621388e7927"
+        },
+        "date": 1797825303937,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic build time (cold, Linux)",
+            "value": 52.73073445217333,
+            "unit": "seconds"
+          },
+          {
+            "name": "synthetic build time (warm, Linux)",
+            "value": 0.4426247556200001,
             "unit": "seconds"
           }
         ]
