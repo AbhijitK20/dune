@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797812199294,
+  "lastUpdate": 1797817076844,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -740763,6 +740763,35 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic watch build time (warm, Linux)",
             "value": 3.2610235601666666,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "me@rgrinberg.com",
+            "name": "Rudi Grinberg",
+            "username": "rgrinberg"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "9089fa609a8ff035572fd3e2eac7a39d668ca402",
+          "message": "perf(dune-rpc-lwt): scan Csexp tokens and lengths inline in Channel.read (#18577)\n\nScans Csexp delimiters and decimal atom-length prefixes directly from\n`Lwt_io.direct_access`'s buffer in `Dune_rpc_lwt.V1.Channel.read`,\nbringing it in line with `Csexp_rpc.Session.read` (#18564).\n\n- Keeps `ptr` and `max` in local variables while scanning buffered\ntokens, writing back `da.da_ptr` only on packet completion, refill, or\nerror.\n- Eliminates per-byte `Csexp.Parser.Lexer.feed` calls and `Atom n`\nallocations on the hot path, and handles buffered atoms and empty atoms\n(`\"\"`) inline without recursive `read_atom` dispatch.\n- Adds expect tests covering truncated/invalid/overflowing length\nprefixes, unmatched `)`, and 1-byte refill chunks splitting multi-digit\nlengths and atom bodies.\n\nBenchmark (2,000 notifications, 700k atoms / 40.2 MB, 64 KiB buffer,\nmedians of 3 runs):\n- In-memory channel read: **51.4 ms -> 39.7 ms** (−23%, −10 MB minor)\n- Over Unix socketpair: **50.1 ms -> 45.6 ms** (−9%, −10 MB minor)\n\nSigned-off-by: Rudi Grinberg <me@rgrinberg.com>",
+          "timestamp": "2026-12-21T09:29:26+08:00",
+          "tree_id": "8e0778deadab00fd27caf185b8be1b7fe16f9a23",
+          "url": "https://github.com/ocaml/dune/commit/9089fa609a8ff035572fd3e2eac7a39d668ca402"
+        },
+        "date": 1797816695716,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic watch build time (warm, Linux)",
+            "value": 3.04987976356,
             "unit": "seconds"
           }
         ]
