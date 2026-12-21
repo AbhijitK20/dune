@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797874887180,
+  "lastUpdate": 1797875213178,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -526827,6 +526827,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic build time (warm, Linux)",
             "value": 0.4805274945133334,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "me@rgrinberg.com",
+            "name": "Rudi Grinberg",
+            "username": "rgrinberg"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "538458c31089848522f1ddb746254875ef339602",
+          "message": "refactor(dune_scheduler): drop waiter callback and share Event.Queue.next loop (#18642)\n\nTwo small cleanups in `src/dune_scheduler/scheduler.ml`:\n\n1. Drop the single-caller `waiter` callback from\n`wait_for_process_with_timeout` and call `wait_for_build_process`\ndirectly.\n2. Factor a direct `next_event_or_shutdown` helper shared by\n`cleanup_iter` and `Run_once.iter`.",
+          "timestamp": "2026-12-22T01:02:11+08:00",
+          "tree_id": "d698f74eaf51e49062e3205147a0538e46d2a8f8",
+          "url": "https://github.com/ocaml/dune/commit/538458c31089848522f1ddb746254875ef339602"
+        },
+        "date": 1797875212032,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic build time (cold, Linux)",
+            "value": 63.262185052793335,
+            "unit": "seconds"
+          },
+          {
+            "name": "synthetic build time (warm, Linux)",
+            "value": 0.48322943312666666,
             "unit": "seconds"
           }
         ]
