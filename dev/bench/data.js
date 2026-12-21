@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797886153793,
+  "lastUpdate": 1797886482049,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -526929,6 +526929,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic build time (warm, Linux)",
             "value": 0.35161773121333334,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "alizter@gmail.com",
+            "name": "Ali Caglayan",
+            "username": "Alizter"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "b2fca1625e5bc5d22a44e9e80f3473b36fff60c9",
+          "message": "test(pkg): read through a directory symlink in a source archive (#18658)\n\nThe local tarball test previously read `real_dir/file.txt` and listed\nboth directory names. That could pass even if `link_to_dir` was dangling\nor empty: `ls` shows the entry, but does not follow it.\n\nThe build action now reads `link_to_dir/file.txt` so the test fails if\nthe recipe cannot reach the file through the archived link. A separate\n`cat` after the build keeps the original check that `real_dir/file.txt`\nstill contains `content`. The listing still checks that both names\nexist.\n\nThe revised wording describes what the test checks rather than claiming\nextraction preserves a symlink. Resolving the link to a directory during\nextraction is also valid. Only the local tarball case changes.",
+          "timestamp": "2026-12-21T20:31:11Z",
+          "tree_id": "591b16e5af96a1ce3a7ab20c8d3ada5bd4bdef66",
+          "url": "https://github.com/ocaml/dune/commit/b2fca1625e5bc5d22a44e9e80f3473b36fff60c9"
+        },
+        "date": 1797886481004,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic build time (cold, Linux)",
+            "value": 63.76625844426,
+            "unit": "seconds"
+          },
+          {
+            "name": "synthetic build time (warm, Linux)",
+            "value": 0.5153371362533333,
             "unit": "seconds"
           }
         ]
