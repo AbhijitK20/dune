@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797890546295,
+  "lastUpdate": 1797891758462,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -742212,6 +742212,35 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic watch build time (warm, Linux)",
             "value": 3.8035968773933333,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "alizter@gmail.com",
+            "name": "Ali Caglayan",
+            "username": "Alizter"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "6f762067f58bd0fcdb2fcfb8d5619936f0cb22b9",
+          "message": "test(pkg): cover dropped development post dependencies (#18664)\n\nRecord the behavior before #18661. Dropping `:post` dependencies needed\nonly for tests or development setup leaves tools out of the lockdir and\ncan make validation fail. Between workspace packages, dropping the same\nedge hides a cycle from `dune describe pkg list-locked-dependencies\n--transitive`.",
+          "timestamp": "2026-12-21T22:14:04Z",
+          "tree_id": "a7c23e56a54aa40d5bfe20c918ce741eb0477775",
+          "url": "https://github.com/ocaml/dune/commit/6f762067f58bd0fcdb2fcfb8d5619936f0cb22b9"
+        },
+        "date": 1797891373700,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic watch build time (warm, Linux)",
+            "value": 3.0569347776133333,
             "unit": "seconds"
           }
         ]
