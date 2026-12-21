@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797868571105,
+  "lastUpdate": 1797868772776,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -526691,6 +526691,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic build time (warm, Linux)",
             "value": 0.3531170532466667,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "me@rgrinberg.com",
+            "name": "Rudi Grinberg",
+            "username": "rgrinberg"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "c39639f379eea6f03a04c76dd977550831246afa",
+          "message": "test(rpc): initialize session before closing peer socket in malformed atom test (#18620)\n\nIn `\"csexp session handles malformed atom lengths\"` (added in #18596),\ninitialize the `Csexp_rpc.Session` before closing `fd2`.\n\nOn macOS, `Session.of_fd` calls `setsockopt(SO_NOSIGPIPE)`, which fails\nwith `EINVAL` if the peer socket has already been closed. Same fix as\n#18581.\n\nSigned-off-by: Rudi Grinberg <me@rgrinberg.com>",
+          "timestamp": "2026-12-21T23:47:27+08:00",
+          "tree_id": "bc15cef79bd3ecb8c8bcd56087b1c5ba91a3a9b5",
+          "url": "https://github.com/ocaml/dune/commit/c39639f379eea6f03a04c76dd977550831246afa"
+        },
+        "date": 1797868772357,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic build time (cold, Linux)",
+            "value": 39.26770516709333,
+            "unit": "seconds"
+          },
+          {
+            "name": "synthetic build time (warm, Linux)",
+            "value": 0.36499075134666664,
             "unit": "seconds"
           }
         ]
