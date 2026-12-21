@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797886482049,
+  "lastUpdate": 1797889226202,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -742086,6 +742086,35 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic watch build time (warm, Linux)",
             "value": 3.781927018293333,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "alizter@gmail.com",
+            "name": "Ali Caglayan",
+            "username": "Alizter"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "1acc11672665c15d0d0c5ba14a8128242fe695d4",
+          "message": "feat: support `NO_COLOR` and `FORCE_COLOR` instead of `CLICOLOR` (#18025)\n\nFollow the https://no-color.org and https://force-color.org/\nconventions: a\nnon-empty `NO_COLOR` environment variable disables colors, a non-empty\n`FORCE_COLOR` environment variable forces them and takes precedence over\n`NO_COLOR`.\n\nThe `CLICOLOR` environment variable is no longer read.\n\nThe `CLICOLOR_FORCE` is retained as a deprecated alias with its\nprevious semantics when `FORCE_COLOR` is unset or empty.\n\nCf #6607 #2339 #8933.\n\nFixes https://github.com/ocaml/dune/issues/8933",
+          "timestamp": "2026-12-21T21:29:40Z",
+          "tree_id": "8d337f2980642a196c9e59eb41a4c2f4ce952169",
+          "url": "https://github.com/ocaml/dune/commit/1acc11672665c15d0d0c5ba14a8128242fe695d4"
+        },
+        "date": 1797888738639,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic watch build time (warm, Linux)",
+            "value": 3.958871114746666,
             "unit": "seconds"
           }
         ]
