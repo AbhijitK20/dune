@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797876641101,
+  "lastUpdate": 1797876911550,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -526861,6 +526861,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic build time (warm, Linux)",
             "value": 0.48322943312666666,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "alizter@gmail.com",
+            "name": "Ali Caglayan",
+            "username": "Alizter"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "f8bf18eb7dd8278aaa5e6ead9b1ccb8d3e43495f",
+          "message": "test(pkg): dev tools run without the environment of their dependencies (#17559)\n\nShowcase the issue described in #17555.",
+          "timestamp": "2026-12-21T18:02:01Z",
+          "tree_id": "628451e1da64f1f4f03f9b07f0e8cd4f0da2c08e",
+          "url": "https://github.com/ocaml/dune/commit/f8bf18eb7dd8278aaa5e6ead9b1ccb8d3e43495f"
+        },
+        "date": 1797876909862,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic build time (cold, Linux)",
+            "value": 52.14831131980666,
+            "unit": "seconds"
+          },
+          {
+            "name": "synthetic build time (warm, Linux)",
+            "value": 0.4161472877466667,
             "unit": "seconds"
           }
         ]
