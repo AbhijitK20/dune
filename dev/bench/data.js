@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797858290188,
+  "lastUpdate": 1797858577258,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -526521,6 +526521,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic build time (warm, Linux)",
             "value": 0.44180922100000003,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "me@rgrinberg.com",
+            "name": "Rudi Grinberg",
+            "username": "rgrinberg"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "7bcf45dc7a41badf3b7315e55e1077d0a9cbd8ad",
+          "message": "refactor(stdune): simplify Spawn vfork selection, windows args, and dune_spawn_pipe (#18605)",
+          "timestamp": "2026-12-21T20:55:35+08:00",
+          "tree_id": "eec2b3bc1845685a3605c4ed974420ffd1095a42",
+          "url": "https://github.com/ocaml/dune/commit/7bcf45dc7a41badf3b7315e55e1077d0a9cbd8ad"
+        },
+        "date": 1797858575753,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic build time (cold, Linux)",
+            "value": 55.69729216508667,
+            "unit": "seconds"
+          },
+          {
+            "name": "synthetic build time (warm, Linux)",
+            "value": 0.44961636979333336,
             "unit": "seconds"
           }
         ]
