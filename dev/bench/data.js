@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797811913765,
+  "lastUpdate": 1797812199294,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -526215,6 +526215,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic build time (warm, Linux)",
             "value": 0.3619048719733334,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "alizter@gmail.com",
+            "name": "Ali Caglayan",
+            "username": "Alizter"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "c7b236e5ffa55e05636cd081da32f6d0cd6e71f1",
+          "message": "test(install): check library selection in per-package META files (#18584)\n\nBuild three META files together and check that each lists only its own\nenabled libraries, including packaged private libraries. A deprecated\nname can still appear when its destination is missing.",
+          "timestamp": "2026-12-20T23:48:13Z",
+          "tree_id": "2f60ab8aeebcb39e4379f646bf00efc7f7214578",
+          "url": "https://github.com/ocaml/dune/commit/c7b236e5ffa55e05636cd081da32f6d0cd6e71f1"
+        },
+        "date": 1797812198469,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic build time (cold, Linux)",
+            "value": 55.71897095320667,
+            "unit": "seconds"
+          },
+          {
+            "name": "synthetic build time (warm, Linux)",
+            "value": 0.4125697064066667,
             "unit": "seconds"
           }
         ]
