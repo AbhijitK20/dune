@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797864483407,
+  "lastUpdate": 1797865126019,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -741456,6 +741456,35 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic watch build time (warm, Linux)",
             "value": 3.7686489134600003,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "me@rgrinberg.com",
+            "name": "Rudi Grinberg",
+            "username": "rgrinberg"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "d49436a76ca511a75a6381e0560f1c62b3c49b1b",
+          "message": "refactor(dune-rpc): simplify Versioned.Builder and deduplicate Progress codecs (#18602)\n\n- Replace `packed list Method.Name.Map.t` in `Versioned.Builder` with\n`Method.Version.Set.t Method.Name.Map.t`, removing the existential\n`packed` GADT and redundant `Univ_map` traversals.\n- Share one `Progress.make_sexp` helper across v1/v2/v3 in\n`Exported_types.Progress`, removing the duplicate `'counts legacy`\nvariant and conversion wrappers in `Procedures` (wire format and RPC\ndigests unchanged).",
+          "timestamp": "2026-12-21T22:42:59+08:00",
+          "tree_id": "724023570abcd17bc703a81421e09b1f41e487f9",
+          "url": "https://github.com/ocaml/dune/commit/d49436a76ca511a75a6381e0560f1c62b3c49b1b"
+        },
+        "date": 1797864643998,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic watch build time (warm, Linux)",
+            "value": 3.7261112689666667,
             "unit": "seconds"
           }
         ]
