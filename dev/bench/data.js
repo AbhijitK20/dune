@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797819913757,
+  "lastUpdate": 1797820564298,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -741015,6 +741015,35 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic watch build time (warm, Linux)",
             "value": 3.71822055644,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "me@rgrinberg.com",
+            "name": "Rudi Grinberg",
+            "username": "rgrinberg"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "c582953eed81ae1ae8300a654f94f61b2cfcfd06",
+          "message": "refactor(rpc): remove Lexer fallback from Csexp_rpc.Session.read (#18596)\n\nRemoves the `Csexp.Parser.Lexer` fallback (`Lexer`, `in_lexer`,\n`loop_lexer`, `tok_start`) from `Csexp_rpc.Session.read`:\n\n- When `scan_len` reaches the end of the buffer, advance `in_buf` and\nreturn `` `Refill_len (parser, n) ``, resuming length scanning directly\nafter refill (and returning premature EOF if the stream ends\nmid-length).\n- Report the exact same `Csexp.Parser.Parse_error` messages as\n`Csexp.Parser.Lexer.feed` directly on invalid token-start characters,\ninvalid mid-length characters, and lengths exceeding\n`Sys.max_string_length`.\n- Add expect tests in `csexp_rpc_tests.ml` covering malformed atom\nlengths, oversized lengths, and mid-length EOF.\n\nSigned-off-by: Rudi Grinberg <me@rgrinberg.com>",
+          "timestamp": "2026-12-21T10:25:14+08:00",
+          "tree_id": "3d8b90566b40f49c4eb9db6a87393f45379e211b",
+          "url": "https://github.com/ocaml/dune/commit/c582953eed81ae1ae8300a654f94f61b2cfcfd06"
+        },
+        "date": 1797820297119,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic watch build time (warm, Linux)",
+            "value": 2.4333072389133332,
             "unit": "seconds"
           }
         ]
