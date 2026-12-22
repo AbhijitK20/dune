@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797949391647,
+  "lastUpdate": 1797950071066,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -743535,6 +743535,35 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic watch build time (warm, Linux)",
             "value": 3.7373439579800003,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "me@rgrinberg.com",
+            "name": "Rudi Grinberg",
+            "username": "rgrinberg"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "5a3194bacac4cfbfdf603d7dedfc06b16681c211",
+          "message": "refactor(internal): avoid Ast/Cst round-trip in sexp-pp --format=csexp (#18690)\n\n`Sexp_io.parse_csexps` converted `Sexp.t` through `Dune_lang.Ast` and\n`Dune_lang.Cst` only for `Sexp_pp` to immediately unwrap back via\n`Dune_lang.Cst.to_sexp`. Return `Dune_lang.t list` directly from\n`parse_csexps` and print without the round-trip.\n\nSigned-off-by: Rudi Grinberg <me@rgrinberg.com>",
+          "timestamp": "2026-12-22T22:15:28+08:00",
+          "tree_id": "923ce4bf4d65e9393a1a4a2aa30fa53793546722",
+          "url": "https://github.com/ocaml/dune/commit/5a3194bacac4cfbfdf603d7dedfc06b16681c211"
+        },
+        "date": 1797949582483,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic watch build time (warm, Linux)",
+            "value": 3.7321222039533333,
             "unit": "seconds"
           }
         ]
