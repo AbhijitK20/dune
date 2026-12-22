@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797903607230,
+  "lastUpdate": 1797904575858,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -742590,6 +742590,35 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic watch build time (warm, Linux)",
             "value": 2.81717833774,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "alizter@gmail.com",
+            "name": "Ali Caglayan",
+            "username": "Alizter"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "7dbdce9ff6dc0641867b992b91a255d6f1053a15",
+          "message": "test(pkg): show a test-only post dependency lost in both orders of a disjunction (#18674)\n\nThe project needs `a` for tests. Its other use of `a` also requires `c`,\nwhich is unavailable, so the solver must choose `b`. In both orders of\nthe disjunction, `dune pkg lock` drops `a` and the resulting lockdir\nfails validation. Extends #18668 with a case only partially addressed by\n#18661.",
+          "timestamp": "2026-12-22T01:45:25Z",
+          "tree_id": "79d782e80b7497e1f570f2109df8d9036eb0cb0d",
+          "url": "https://github.com/ocaml/dune/commit/7dbdce9ff6dc0641867b992b91a255d6f1053a15"
+        },
+        "date": 1797904086373,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic watch build time (warm, Linux)",
+            "value": 3.762123210126667,
             "unit": "seconds"
           }
         ]
