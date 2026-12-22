@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797963043992,
+  "lastUpdate": 1797963225920,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -528051,6 +528051,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic build time (warm, Linux)",
             "value": 0.40407368476666666,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "alizter@gmail.com",
+            "name": "Ali Caglayan",
+            "username": "Alizter"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "3e57a529291c45233c52dd78f977e43573b58faa",
+          "message": "nix: simplify dev shells and fix scope evaluation (#18714)\n\nUse the same OCaml overlay mechanism for `scope` as for other dev\nshells. Override only Dune’s source so `dune-configurator` can still\ncall `dune.override`. Reuse the flake’s shard names and drop the unused\npackage exclusion list.",
+          "timestamp": "2026-12-22T18:01:41Z",
+          "tree_id": "45a5a84cc2773a40b2869ad51ba393d83b98d011",
+          "url": "https://github.com/ocaml/dune/commit/3e57a529291c45233c52dd78f977e43573b58faa"
+        },
+        "date": 1797963225570,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic build time (cold, Linux)",
+            "value": 35.442868714326664,
+            "unit": "seconds"
+          },
+          {
+            "name": "synthetic build time (warm, Linux)",
+            "value": 0.30355801396000004,
             "unit": "seconds"
           }
         ]
