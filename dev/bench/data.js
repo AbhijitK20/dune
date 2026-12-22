@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797926607712,
+  "lastUpdate": 1797927124607,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -743283,6 +743283,35 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic watch build time (warm, Linux)",
             "value": 2.933836586633334,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "me@rgrinberg.com",
+            "name": "Rudi Grinberg",
+            "username": "rgrinberg"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "5b743fa881c2ca3d850dc67a5775c48a8f5b9d4d",
+          "message": "refactor(dune_scheduler): replace Event_source list with direct next_unlocked (#18535)\n\nReplace the `Event_source` list + `List.find_map` combinator in\n`Event.Queue.next` with a direct priority-ordered `next_unlocked`\nfunction, avoiding closure allocation on every scheduler tick.\n\nSigned-off-by: Rudi Grinberg <me@rgrinberg.com>",
+          "timestamp": "2026-12-22T15:48:31+08:00",
+          "tree_id": "de0b228c0e5204dec61f1b7fd4de481d3e60aba4",
+          "url": "https://github.com/ocaml/dune/commit/5b743fa881c2ca3d850dc67a5775c48a8f5b9d4d"
+        },
+        "date": 1797926739959,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic watch build time (warm, Linux)",
+            "value": 3.0516589169799997,
             "unit": "seconds"
           }
         ]
