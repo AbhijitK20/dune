@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797905967931,
+  "lastUpdate": 1797906680835,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -742716,6 +742716,35 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic watch build time (warm, Linux)",
             "value": 3.0890647711400003,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "me@rgrinberg.com",
+            "name": "Rudi Grinberg",
+            "username": "rgrinberg"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "168a802d1c3c523decd0a11a63c82a1d90a60754",
+          "message": "fix(rocq): reject extracted files outside the stanza's directory (#18611)\n\nNaming a file in a subdirectory in `extracted_files` (or a module like\n`sub/extr` in `extracted_modules` before Rocq lang 0.13) made Dune raise\nan internal error when loading the directory. Extraction writes its\nfiles next to the stanza, so these names are now rejected with an error\non the field, as Alizter suggested in the issue, with a hint to copy the\nfile elsewhere with a rule.\n\nThe first commit adds a cram test that shows the internal error, and the\nsecond commit turns it into the user error. The test lives with the\nother Rocq tests, so it only runs in the Rocq CI job. I ran it locally\nwith a stub `rocq` on the PATH, since the error is raised before Rocq is\ncalled.\n\nFixes #10679",
+          "timestamp": "2026-12-22T10:14:40+08:00",
+          "tree_id": "6d5a5e96aae22592e2fcec72ec270d7c8cf1c173",
+          "url": "https://github.com/ocaml/dune/commit/168a802d1c3c523decd0a11a63c82a1d90a60754"
+        },
+        "date": 1797906170001,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic watch build time (warm, Linux)",
+            "value": 3.2002271428466664,
             "unit": "seconds"
           }
         ]
