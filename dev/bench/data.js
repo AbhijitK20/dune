@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797907544434,
+  "lastUpdate": 1797907757917,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -527337,6 +527337,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic build time (warm, Linux)",
             "value": 0.4374361032733334,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "guptakushagra002@gmail.com",
+            "name": "Kushagra Gupta",
+            "username": "KushagraGupta02"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "7b4e3d877e78d231df330ede9210170f20d514f5",
+          "message": "fix(ppx): link the driver in bytecode when a rewriter is bytecode only (#18612)\n\nA ppx rewriter in a library with `(modes byte)` was silently left out of\nthe ppx driver, because the driver is linked natively when `ocamlopt` is\navailable and the library has no native archive. The driver is now\nlinked in bytecode (`-custom`, as when `ocamlopt` is missing) if any\nlibrary in it is bytecode only. This is the second option rgrinberg\nsuggested in the issue. Such a driver is slower, but it applies the\nrewriter instead of skipping it.\n\nThe repro test from #9653 now shows the rewriter running.\n\nFixes #9650\n\n---------\n\nSigned-off-by: Kushagra Gupta <guptakushagra002@gmail.com>",
+          "timestamp": "2026-12-22T10:30:30+08:00",
+          "tree_id": "741718148305573a2ed803852cbae634a37a80f0",
+          "url": "https://github.com/ocaml/dune/commit/7b4e3d877e78d231df330ede9210170f20d514f5"
+        },
+        "date": 1797907756512,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic build time (cold, Linux)",
+            "value": 40.91678650721334,
+            "unit": "seconds"
+          },
+          {
+            "name": "synthetic build time (warm, Linux)",
+            "value": 0.3310212269733334,
             "unit": "seconds"
           }
         ]
