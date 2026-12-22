@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797952888923,
+  "lastUpdate": 1797953162612,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -527813,6 +527813,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic build time (warm, Linux)",
             "value": 0.4752546422933334,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "me@rgrinberg.com",
+            "name": "Rudi Grinberg",
+            "username": "rgrinberg"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "e9d93a400a9c17734dc2a02630ddc8a535bb028d",
+          "message": "refactor(dune_trace): remove lazy knot in Out.create and deduplicate at_exit (#18695)\n\nSplit out of #18593: remove the `let rec lazy` knot in `Out.create` and\ndeduplicate `at_exit` registration in `src/dune_trace/`.\n\nSigned-off-by: Rudi Grinberg <me@rgrinberg.com>",
+          "timestamp": "2026-12-22T23:04:15+08:00",
+          "tree_id": "0925f3b5ea89fc908c2054ea3f1e3ad78bfee8d1",
+          "url": "https://github.com/ocaml/dune/commit/e9d93a400a9c17734dc2a02630ddc8a535bb028d"
+        },
+        "date": 1797953160957,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic build time (cold, Linux)",
+            "value": 52.51938553918,
+            "unit": "seconds"
+          },
+          {
+            "name": "synthetic build time (warm, Linux)",
+            "value": 0.47252064426666673,
             "unit": "seconds"
           }
         ]
