@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797905699338,
+  "lastUpdate": 1797905967931,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -527269,6 +527269,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic build time (warm, Linux)",
             "value": 0.49289746994,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "alizter@gmail.com",
+            "name": "Ali Caglayan",
+            "username": "Alizter"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "d11e7cea88dcd400471098fc1e45e38b62dd07f9",
+          "message": "test(pkg): preserve later dependency paths after an environment reset (#18673)\n\nSome compiler packages reset CAML_LD_LIBRARY_PATH with =, and ocamlfind can use a stublibs entry to locate lib/findlib.conf. Check that the reset discards an earlier export but a later dependency still supplies a usable path to its configuration file. Also check that an explicit MANPATH prepend stays first, so putting all installation paths ahead of package exports would not satisfy the test.\n\nSigned-off-by: Ali Caglayan <alizter@gmail.com>",
+          "timestamp": "2026-12-22T10:06:22+08:00",
+          "tree_id": "38d920ee01ec323ec3829fff516da2769588491a",
+          "url": "https://github.com/ocaml/dune/commit/d11e7cea88dcd400471098fc1e45e38b62dd07f9"
+        },
+        "date": 1797905966473,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic build time (cold, Linux)",
+            "value": 51.45384923964,
+            "unit": "seconds"
+          },
+          {
+            "name": "synthetic build time (warm, Linux)",
+            "value": 0.40315947745333336,
             "unit": "seconds"
           }
         ]
