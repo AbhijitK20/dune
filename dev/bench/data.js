@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797948397075,
+  "lastUpdate": 1797949067035,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -743472,6 +743472,35 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic watch build time (warm, Linux)",
             "value": 2.477955501206667,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "me@rgrinberg.com",
+            "name": "Rudi Grinberg",
+            "username": "rgrinberg"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "8897027a5c95a7eb694ed79aa83cc33b65f02930",
+          "message": "refactor(opam_solver): remove unreachable Feed_problem and ConflictsRole variants (#18689)\n\n`Input.Role.rejects` always returned an empty `notes` list, and ``\n`ConflictsRole `` was never constructed. Drop the empty tuple element\nfrom `Role.rejects` along with `Note.Feed_problem` and `` `ConflictsRole\n``.\n\nSigned-off-by: Rudi Grinberg <me@rgrinberg.com>",
+          "timestamp": "2026-12-22T22:06:39+08:00",
+          "tree_id": "748da8ba2eb120541f19468df157ea04e2d30816",
+          "url": "https://github.com/ocaml/dune/commit/8897027a5c95a7eb694ed79aa83cc33b65f02930"
+        },
+        "date": 1797948580294,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic watch build time (warm, Linux)",
+            "value": 3.7373439579800003,
             "unit": "seconds"
           }
         ]
