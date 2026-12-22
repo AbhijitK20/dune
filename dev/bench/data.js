@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797953162612,
+  "lastUpdate": 1797953697723,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -743724,6 +743724,35 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic watch build time (warm, Linux)",
             "value": 2.97278557546,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "alizter@gmail.com",
+            "name": "Ali Caglayan",
+            "username": "Alizter"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "12e6f8f408f8df39f3c26c4954d06f6f33e8a64e",
+          "message": "test(stdune): show Path.drop_prefix failing on several separators (#18704)\n\nSplit out of #17780 as asked there. It's test only, so it has no\nchangelog entry, and the Entry Check needs the `no changelog` label,\nwhich I can't add.\n\nThis adds two tests that record what `Path.drop_prefix` does when more\nthan one separator follows the prefix. Right now it drops the prefix and\none separator, then hands the rest to `Local.of_string`. With `/a/b//c`\nand the prefix `/a/b`, the rest is `/c`, which still looks absolute, so\nit raises the internal error `\"Local.relative: received absolute path\"`.\n\n- An expect test next to the other `Path.drop_prefix` ones in\n`otherlibs/stdune/test/path_tests.ml`.\n- One more case in the cram test\n`absolute-paths/describe-pp-absolute.t`, where `dune describe pp\n$PWD//foo.ml` hits the same internal error. A doubled separator like\nthat is what `$dir/foo.ml` turns into when `$dir` ends in a slash. The\ncase drops everything from `Raised at` on, so the backtrace stays out of\nthe expected output.\n\n#17780 fixes it, and with these tests in first, its diff shows how the\noutput changes.\n\nValidation on main 752228037, macOS arm64, OCaml 5.5.0\n\n- Both tests pass as is, and `dune build @fmt` passes.\n- With #17780's fix applied they pass with its updated expectations, and\nwith the old expectations they fail on exactly the two cases #17780\nupdates.\n- Linux and Windows weren't run locally.\n\nAI assistance (Claude Code) was used to investigate the issue, write the\ntests, and run the validation.\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)",
+          "timestamp": "2026-12-22T15:10:22Z",
+          "tree_id": "d7f2e18d055ce1ed90537ce9cb25b7c189565b32",
+          "url": "https://github.com/ocaml/dune/commit/12e6f8f408f8df39f3c26c4954d06f6f33e8a64e"
+        },
+        "date": 1797953307882,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic watch build time (warm, Linux)",
+            "value": 3.1668027879,
             "unit": "seconds"
           }
         ]
