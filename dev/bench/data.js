@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797959852210,
+  "lastUpdate": 1797960118717,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -528017,6 +528017,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic build time (warm, Linux)",
             "value": 0.31209716094666673,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "me@rgrinberg.com",
+            "name": "Rudi Grinberg",
+            "username": "rgrinberg"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "73fc7821b0dcfdb76b78e93e7b4f466645caed3c",
+          "message": "refactor(dune_sexp): add stateless single-syntax Versioned_file API and migrate callers (#18683)\n\nAdd stateless `load_exn`, `load`, and `parse_contents` functions\nparameterized directly by `Syntax.t` to `Dune_sexp.Versioned_file`, and\nmigrate the four single-language `unit` callers (`Workspace`,\n`Dune_config_file`, `Lock_dir`, `Dune_package`) off `Versioned_file.Make\n(Unit)` + `Lang.register`.\n\nThis drops four mutable language registry tables, the unused\n`Lock_dir.Metadata` export, and a dead language check in\n`Lock_dir.load_metadata`.\n\n---------\n\nSigned-off-by: Rudi Grinberg <me@rgrinberg.com>",
+          "timestamp": "2026-12-23T01:08:54+08:00",
+          "tree_id": "3decbf97e2e98d0f1d90f5c514cdc33c0adad8fc",
+          "url": "https://github.com/ocaml/dune/commit/73fc7821b0dcfdb76b78e93e7b4f466645caed3c"
+        },
+        "date": 1797960117214,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic build time (cold, Linux)",
+            "value": 50.927995024333335,
+            "unit": "seconds"
+          },
+          {
+            "name": "synthetic build time (warm, Linux)",
+            "value": 0.40407368476666666,
             "unit": "seconds"
           }
         ]
