@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797957032289,
+  "lastUpdate": 1797958940235,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -743976,6 +743976,35 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic watch build time (warm, Linux)",
             "value": 2.4301862770133336,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "janno@skylabs-ai.com",
+            "name": "Jan-Oliver Kaiser",
+            "username": "Janno"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "9506284d32d6fc5ae10e76bf8f75cde6278c3cd1",
+          "message": "Use threads to read from and write to copy mode cache (#18164)\n\n<!-- Thank you for contributing to dune!\n\n For general guidelines on contributing to dune, see\nhttps://github.com/ocaml/dune/blob/main/CONTRIBUTING.md#developing-dune\n-->\n\n## Description\nAFAIK, dune interacts with the cache sequentially, purely on the main\nthread. Depending on the storage used, this can become a bottleneck in\ntwo ways: 1) any kind of latency kills throughput when many small files\nare involved and, 2) if single-file read/write speed is less than the\ntotal throughput capacity of the devices that are participating, the\nlack of parallelism simply makes the build take longer.\n\nThis PR attempts to change this. As noted in the commit messages,\nneither reading nor writing uses threads for *every step*; there are\nthread safety concerns. But the lion share of work no happens in\nparallel and this allows for much better bandwidth saturation over NFS,\nwhere latency ruins throughput when accesses happen sequentially. I\nrealize that NFS is not actively supported any more but the change is\nnot specific to NFS in any way. In fact, even on a tmpfs cache in\nmemory, where the lack of latency really works against the benefits of\nthis PR, this change can sometimes help when many large files (such as\nbig .vo files produced by rocq) need to be stored or restored.\n\nThat being said, there is about 45us of overhead for every handoff to a\nthread and there is also contention on OCaml's runtime lock in cases\nwhere a lot of files are restored at once. That does hurt when files are\nvery numerous and small. Similarly, when the copy actually ends up being\na reflink, the handoff to threads wasted time. These overheads are small\ncompared to anything a build would actually do in terms of computation.\nFor restoring, I have managed to produce 1x overheads (i.e. 2x total) in\nsynthetic benchmarks but I am not entirely sure where that comes from.\nStoring seems to be almost always faster, possible because the data\nneeds to be produced in some way and that almost inevitably means time\npasses between the cache work, probably leading to less contention. I've\nnot seen overhead bigger than 10% for storing data in my benchmarks.\n\nFor this reason, the new behavior is guarded by two flags,\n`BACKGROUND_SHARED_CACHE_{STORE,RESTORE}`, which are disabled by\ndefault.\n\n## Related Issue and Motivation\n<!-- Why is this change required? What problem does it solve? -->\n<!-- If it closes an open issue, link to the issue here. -->\n<!-- Non-trivial contributions are expected to be preceded by an issue,\nas\n     per CONTRIBUTING.md. -->\n\nFixes #NNN\n\n## Checklist\n\n- [ ] Tests added, if applicable.\n- [ ] [Change log entry\nadded](../CONTRIBUTING.md#updating-the-changelog) for any user-facing\nchanges.\n- [ ] Documentation added for any user-facing changes.\n\n---------\n\nSigned-off-by: Jan-Oliver Kaiser <janno@skylabs-ai.com>\nSigned-off-by: Rudi Grinberg <me@rgrinberg.com>\nCo-authored-by: Rudi Grinberg <me@rgrinberg.com>",
+          "timestamp": "2026-12-23T00:53:39+08:00",
+          "tree_id": "3aa47953bb7da9b8ad8c7938bd9c929902b8856f",
+          "url": "https://github.com/ocaml/dune/commit/9506284d32d6fc5ae10e76bf8f75cde6278c3cd1"
+        },
+        "date": 1797958592909,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic watch build time (warm, Linux)",
+            "value": 2.3744431456133333,
             "unit": "seconds"
           }
         ]
