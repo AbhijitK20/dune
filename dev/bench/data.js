@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797954502868,
+  "lastUpdate": 1797954769005,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -527881,6 +527881,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic build time (warm, Linux)",
             "value": 0.43759604914666667,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "me@rgrinberg.com",
+            "name": "Rudi Grinberg",
+            "username": "rgrinberg"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "15a2157fa8677a34e9a481bb6422c203414788c9",
+          "message": "feat(rule-plugins): preserve locations on invocation arguments (#18676)\n\nSend invocation arguments to rule plugins as located Sexp.Ast.t values\n(bumping dune/rules-plugin/load-rules to version 2) instead of stripping\nlocations with Ast.remove_locs, and expose Loc in dune-rules-plugin and\ndune-rules-plugin-lwt.\n\nSigned-off-by: Rudi Grinberg <me@rgrinberg.com>",
+          "timestamp": "2026-12-22T23:26:34+08:00",
+          "tree_id": "0044764dc77c6b1eadf351f12223397bff43af54",
+          "url": "https://github.com/ocaml/dune/commit/15a2157fa8677a34e9a481bb6422c203414788c9"
+        },
+        "date": 1797954767554,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic build time (cold, Linux)",
+            "value": 51.10555569177999,
+            "unit": "seconds"
+          },
+          {
+            "name": "synthetic build time (warm, Linux)",
+            "value": 0.42329619636666677,
             "unit": "seconds"
           }
         ]
