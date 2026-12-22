@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797978397029,
+  "lastUpdate": 1797978669696,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -528221,6 +528221,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic build time (warm, Linux)",
             "value": 0.47499211840000005,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "alizter@gmail.com",
+            "name": "Ali Caglayan",
+            "username": "Alizter"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "7d8d7fcc31537e1b38d83d2bca57b07ef9f2d2b8",
+          "message": "test(describe): check enabled_if errors precede target construction (#18731)\n\nCover a test stanza with both an invalid `enabled_if` and an absolute\ntest name. `dune describe tests` should report the invalid boolean\nbefore attempting to construct the target path. This guards against the\nevaluation order regression found while reviewing #18728.",
+          "timestamp": "2026-12-22T22:17:58Z",
+          "tree_id": "2c725da0b17a565056e516c700dfdcf3896968f8",
+          "url": "https://github.com/ocaml/dune/commit/7d8d7fcc31537e1b38d83d2bca57b07ef9f2d2b8"
+        },
+        "date": 1797978668173,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic build time (cold, Linux)",
+            "value": 52.535847763486665,
+            "unit": "seconds"
+          },
+          {
+            "name": "synthetic build time (warm, Linux)",
+            "value": 0.40617306188666663,
             "unit": "seconds"
           }
         ]
