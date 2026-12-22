@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797913357325,
+  "lastUpdate": 1797913637377,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -527439,6 +527439,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic build time (warm, Linux)",
             "value": 0.43087297349333337,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "alizter@gmail.com",
+            "name": "Ali Caglayan",
+            "username": "Alizter"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "0daa8a4ef39b86076e1da9423df44a6c195f56a1",
+          "message": "nix: omit test tools from the microbench shell (#17854)\n\nThe microbenchmark build does not need the general test tools. Keep\n`core_bench` and add `csexp` and `pp` explicitly for `dune_scheduler`\nand `stdune`.",
+          "timestamp": "2026-12-22T04:13:55Z",
+          "tree_id": "0818ad8089f1cc4a70767cb519b42652b9438ccc",
+          "url": "https://github.com/ocaml/dune/commit/0daa8a4ef39b86076e1da9423df44a6c195f56a1"
+        },
+        "date": 1797913635786,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic build time (cold, Linux)",
+            "value": 53.95780554142001,
+            "unit": "seconds"
+          },
+          {
+            "name": "synthetic build time (warm, Linux)",
+            "value": 0.43672285666000005,
             "unit": "seconds"
           }
         ]
