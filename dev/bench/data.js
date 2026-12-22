@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797925578916,
+  "lastUpdate": 1797926337561,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -743220,6 +743220,35 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic watch build time (warm, Linux)",
             "value": 3.8949091394666664,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "me@rgrinberg.com",
+            "name": "Rudi Grinberg",
+            "username": "rgrinberg"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "bc7d6eb4bd9423c94885c17b939c46d16d6b52b3",
+          "message": "perf(engine): skip empty rule cache invalidation scans (#17661)\n\n## Description\n\nShort-circuit `Rule_cache.Workspace_local.Database.digest`\n(`src/dune_engine/rule_cache.ml`) when `t.invalidated_subtrees` is empty\ninstead of calling `invalidation_generation`.\n\n```text\nBefore:\n  digest path ─▶ find digest ─▶ invalidation_generation t.invalidated_subtrees path\n                                  └─ walks Path.Build.parent chain + probes empty table on every lookup\n\nAfter:\n  digest path ─▶ find digest ─▶ length t.invalidated_subtrees = 0  ─▶ Some digest\n                                  └─ non-empty ─▶ invalidation_generation ...\n```\n\n## Motivation\n\nIn normal builds where no subtrees have been invalidated,\n`invalidation_generation` always returns `0` (`<= generation`). Checking\n`Path.Build.Table.length t.invalidated_subtrees = 0` first avoids\nrepeated `Path.Build.parent` walks and table lookups on every cached\ntarget digest query.\n\nSigned-off-by: Rudi Grinberg <me@rgrinberg.com>",
+          "timestamp": "2026-12-22T15:47:55+08:00",
+          "tree_id": "ca5967c929a948a51029e058159567ba88ebe2a6",
+          "url": "https://github.com/ocaml/dune/commit/bc7d6eb4bd9423c94885c17b939c46d16d6b52b3"
+        },
+        "date": 1797925851479,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic watch build time (warm, Linux)",
+            "value": 2.933836586633334,
             "unit": "seconds"
           }
         ]
