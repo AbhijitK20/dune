@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797892764651,
+  "lastUpdate": 1797898711909,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -742338,6 +742338,35 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic watch build time (warm, Linux)",
             "value": 2.33243205916,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "alizter@gmail.com",
+            "name": "Ali Caglayan",
+            "username": "Alizter"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "7c19625619f2aebc3c381c042f65e137c3540dde",
+          "message": "test(pkg): show a test-only post dependency lost to an unsatisfied alternative (#18668)\n\nRecord how `dune pkg lock` drops a test-only `post` dependency when the\nsame package also appears in a disjunction with an unsatisfied version\nconstraint. The other alternative satisfies the disjunction, but the\ntests still need the dropped package. Regression test for #18661.",
+          "timestamp": "2026-12-22T00:05:15Z",
+          "tree_id": "a6267c0e4450de24d5f9a136a1c22c3f6ef4800e",
+          "url": "https://github.com/ocaml/dune/commit/7c19625619f2aebc3c381c042f65e137c3540dde"
+        },
+        "date": 1797898227205,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic watch build time (warm, Linux)",
+            "value": 3.7293094792666666,
             "unit": "seconds"
           }
         ]
