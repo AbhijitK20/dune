@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797956116926,
+  "lastUpdate": 1797956412281,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -527915,6 +527915,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic build time (warm, Linux)",
             "value": 0.42329619636666677,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "me@rgrinberg.com",
+            "name": "Rudi Grinberg",
+            "username": "rgrinberg"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "5f1d9e030517d50a798d16a3063ba345a2dcf4c5",
+          "message": "feat(rule-plugins): report structured user errors and add Request.decode (#18706)\n\nPass the invocation location alongside arguments in Request.t (bumping\ndune/rules-plugin/load-rules to version 3) and return structured\nUser_message.t\nerrors so Sexp.Decoder failures and Dune_rules_plugin.error ~loc\nmessages\nrender directly at the offending source location with snippets and hints\n(falling back to the invocation location when None/Loc.none).\n\n- Expose abstract Make.Request (re-exported in Dune_rules_plugin_lwt)\nwith\n  Request.loc, Request.arguments, and Request.decode, plus error ~loc.\n- Catch Stdune.User_error.E in Dune_rules_plugin.Make.run and return it\nas a\n  structured error response, while continuing to report other uncaught\n  exceptions as plugin failures.\n- Update plugin/dune_rules to decode commands with Request.decode and\n  Sexp.Decoder.enum.\n\nSigned-off-by: Rudi Grinberg <me@rgrinberg.com>",
+          "timestamp": "2026-12-23T00:02:27+08:00",
+          "tree_id": "b03b64e521fc03ad1c1bbceedd872c69bba15359",
+          "url": "https://github.com/ocaml/dune/commit/5f1d9e030517d50a798d16a3063ba345a2dcf4c5"
+        },
+        "date": 1797956411407,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic build time (cold, Linux)",
+            "value": 57.61910591807333,
+            "unit": "seconds"
+          },
+          {
+            "name": "synthetic build time (warm, Linux)",
+            "value": 0.4260900744933333,
             "unit": "seconds"
           }
         ]
