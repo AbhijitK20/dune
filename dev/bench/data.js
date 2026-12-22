@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797950394278,
+  "lastUpdate": 1797951879834,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -743598,6 +743598,35 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic watch build time (warm, Linux)",
             "value": 3.7321222039533333,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "me@rgrinberg.com",
+            "name": "Rudi Grinberg",
+            "username": "rgrinberg"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "261514b52c57ee2ee49cbd0430f93948d80392d2",
+          "message": "refactor(odoc_new): make Classify pure and return Lib.Set.t from Valid.get (#18696)\n\nSplit out of #18524: make `Classify.classify_location` pure (removing\nthe `Fallback` exception), then return `Lib.Set.t` from `Valid.get` and\nhoist `Valid.libs_maps`.\n\n---------\n\nSigned-off-by: Rudi Grinberg <me@rgrinberg.com>",
+          "timestamp": "2026-12-22T22:36:41+08:00",
+          "tree_id": "d5f5a129db129c85a27c62d4144bec3cdd769ec3",
+          "url": "https://github.com/ocaml/dune/commit/261514b52c57ee2ee49cbd0430f93948d80392d2"
+        },
+        "date": 1797951392424,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic watch build time (warm, Linux)",
+            "value": 3.770220233113333,
             "unit": "seconds"
           }
         ]
