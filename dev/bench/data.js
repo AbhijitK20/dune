@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797908685594,
+  "lastUpdate": 1797908955476,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -527371,6 +527371,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic build time (warm, Linux)",
             "value": 0.3310212269733334,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "alizter@gmail.com",
+            "name": "Ali Caglayan",
+            "username": "Alizter"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "76138590bbefb60bc4ae5d92b113e364ac7e5a2e",
+          "message": "test(pkg): show how conflict class order affects solver diagnostics (#18677)\n\nAdd a cram test for a package in two conflict classes. On `main`, the\nsolver cites `dep.1` when explaining why it rejected `dep.4`. Processing\nthe classes in key order as in #18336 makes it cite `dep.2` and `dep.3`\ninstead.",
+          "timestamp": "2026-12-22T02:55:50Z",
+          "tree_id": "06330f8741a77a902e97fd3000822acfe3d5975f",
+          "url": "https://github.com/ocaml/dune/commit/76138590bbefb60bc4ae5d92b113e364ac7e5a2e"
+        },
+        "date": 1797908953941,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic build time (cold, Linux)",
+            "value": 51.87680798017334,
+            "unit": "seconds"
+          },
+          {
+            "name": "synthetic build time (warm, Linux)",
+            "value": 0.4089372759533334,
             "unit": "seconds"
           }
         ]
