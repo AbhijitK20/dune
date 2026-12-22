@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797908955476,
+  "lastUpdate": 1797909481194,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -742905,6 +742905,35 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic watch build time (warm, Linux)",
             "value": 3.0528843803533334,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "alizter@gmail.com",
+            "name": "Ali Caglayan",
+            "username": "Alizter"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "aaed7eaacc1c7e06a43f72cd2dbf269c0bfa2eda",
+          "message": "fix(pkg): always autolock for the current host (#18038)\n\nWhen `dune build` generates a lock directory for the local build, solve\nonly for the host OS and architecture. This lets Linux projects depend\non packages such as `inotify` without requiring a macOS solution.\nExplicit `dune pkg lock` behavior is unchanged.\n\nFixes #17127",
+          "timestamp": "2026-12-22T02:59:04Z",
+          "tree_id": "9a04bbbb883a94716fad3434550f7c5c6e777af9",
+          "url": "https://github.com/ocaml/dune/commit/aaed7eaacc1c7e06a43f72cd2dbf269c0bfa2eda"
+        },
+        "date": 1797909096097,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic watch build time (warm, Linux)",
+            "value": 3.12146537966,
             "unit": "seconds"
           }
         ]
