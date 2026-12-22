@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797966774780,
+  "lastUpdate": 1797971800974,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -744228,6 +744228,35 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic watch build time (warm, Linux)",
             "value": 3.7746591740866666,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "alizter@gmail.com",
+            "name": "Ali Caglayan",
+            "username": "Alizter"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "e2fb92a30a23e55a43e4553ba39f51c621b7637f",
+          "message": "test(pkg): count repeated tool group lock directory loads (#18721)\n\nCount `load_lock_dir` trace events when rebuilding an installed tool and\none of its dependencies. Dune loads the same lock directory twice for\nthe dependency and four times for the tool with two dependencies,\nalthough one load should suffice in either case.",
+          "timestamp": "2026-12-22T20:24:12Z",
+          "tree_id": "58207bfe260d4a699fe47e93e240a5031a798064",
+          "url": "https://github.com/ocaml/dune/commit/e2fb92a30a23e55a43e4553ba39f51c621b7637f"
+        },
+        "date": 1797971411448,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic watch build time (warm, Linux)",
+            "value": 3.297639692946667,
             "unit": "seconds"
           }
         ]
