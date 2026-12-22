@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797900164899,
+  "lastUpdate": 1797900349208,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -527133,6 +527133,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic build time (warm, Linux)",
             "value": 0.4570887307666667,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "alizter@gmail.com",
+            "name": "Ali Caglayan",
+            "username": "Alizter"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "303312b7a4b3629c26216619620a2ebb1e62ca45",
+          "message": "test(pkg): show lock directory constraints ignored for selected depopts (#18669)\n\nSelecting `foo` with `(lock_dir (depopts foo))` currently ignores a\nversion constraint in the same lock directory, even if no version\nsatisfies it. The test also checks that a constraint alone does not\nselect `foo` and an inactive constraint does not drop it.",
+          "timestamp": "2026-12-22T00:33:35Z",
+          "tree_id": "359035ef7ee7b9f0eda2416d23e55febbeda9e99",
+          "url": "https://github.com/ocaml/dune/commit/303312b7a4b3629c26216619620a2ebb1e62ca45"
+        },
+        "date": 1797900348880,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic build time (cold, Linux)",
+            "value": 35.85767107514,
+            "unit": "seconds"
+          },
+          {
+            "name": "synthetic build time (warm, Linux)",
+            "value": 0.3024802967666667,
             "unit": "seconds"
           }
         ]
