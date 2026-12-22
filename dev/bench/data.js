@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797916461563,
+  "lastUpdate": 1797924332773,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -743094,6 +743094,35 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic watch build time (warm, Linux)",
             "value": 3.0861751159733335,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "me@rgrinberg.com",
+            "name": "Rudi Grinberg",
+            "username": "rgrinberg"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "a21520b63a81ec2126c4572d301b452355bf68b7",
+          "message": "refactor(dune_engine): validate Dep.Facts key/value invariants (#18518)\n\n- In `Dep.Facts.digest`, match valid `(dep, fact)` pairs explicitly and\nraise `Code_error` on mismatched pairs instead of silently dropping or\nmis-digesting them.\n- Replace bare `assert (Fact.equal a b)` in `Dep.Facts.union` with\n`Code_error.raise` including the conflicting dep and facts.\n- In `Dep.Fact.Files.create`, assert `files` and `digests` have equal\nlength.\n\nSigned-off-by: Rudi Grinberg <me@rgrinberg.com>",
+          "timestamp": "2026-12-22T15:16:52+08:00",
+          "tree_id": "63eef89b9c885c58f1ce64a5bde908234860f837",
+          "url": "https://github.com/ocaml/dune/commit/a21520b63a81ec2126c4572d301b452355bf68b7"
+        },
+        "date": 1797923946809,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic watch build time (warm, Linux)",
+            "value": 3.2854362588600003,
             "unit": "seconds"
           }
         ]
