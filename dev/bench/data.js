@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797948207413,
+  "lastUpdate": 1797948397075,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -527677,6 +527677,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic build time (warm, Linux)",
             "value": 0.37202291973333335,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "me@rgrinberg.com",
+            "name": "Rudi Grinberg",
+            "username": "rgrinberg"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "4c3b0df06193a759cb6d7ddf723aee3d411bb1bb",
+          "message": "refactor(stdune): remove unused Applicative.Id (#18691)\n\n`Stdune.Applicative.Id` has no callers anywhere in the repository.\n\nSigned-off-by: Rudi Grinberg <me@rgrinberg.com>",
+          "timestamp": "2026-12-22T21:54:29+08:00",
+          "tree_id": "4f8cf43e5d3514061f4a1648c2208a3aed240e22",
+          "url": "https://github.com/ocaml/dune/commit/4c3b0df06193a759cb6d7ddf723aee3d411bb1bb"
+        },
+        "date": 1797948396675,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic build time (cold, Linux)",
+            "value": 36.98250073853334,
+            "unit": "seconds"
+          },
+          {
+            "name": "synthetic build time (warm, Linux)",
+            "value": 0.3181442013533333,
             "unit": "seconds"
           }
         ]
