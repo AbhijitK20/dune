@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797925256672,
+  "lastUpdate": 1797925578916,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -527541,6 +527541,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic build time (warm, Linux)",
             "value": 0.4137583572066667,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "me@rgrinberg.com",
+            "name": "Rudi Grinberg",
+            "username": "rgrinberg"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "f49e397efb73516c530a48cea116d32a9d5462ac",
+          "message": "refactor(dune_scheduler): validate Scheduler, Job_slot, and File_watcher lifecycles (#18530)\n\n- Reject nested `Scheduler.prepare` when a scheduler is already active\nand reset `current := None` on cleanup so callers cannot observe a\ndestroyed scheduler after `Run.go` exits.\n- Reject reusing or running a closed `Scheduler.Job_slot` in\n`Job_slot.run`, and replace bare `assert`s in `Run_once.run` and `sleep`\nwith `Code_error.raise`.\n- Expose `Thread_safe_channel.is_closed` and reject\n`File_watcher.start_sync` and `File_watcher.add_watch` after shutdown.\n\nSigned-off-by: Rudi Grinberg <me@rgrinberg.com>",
+          "timestamp": "2026-12-22T15:29:24+08:00",
+          "tree_id": "60275e1f54ce4560721b796e77f79ed84f022b16",
+          "url": "https://github.com/ocaml/dune/commit/f49e397efb73516c530a48cea116d32a9d5462ac"
+        },
+        "date": 1797925577765,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic build time (cold, Linux)",
+            "value": 62.40086966345999,
+            "unit": "seconds"
+          },
+          {
+            "name": "synthetic build time (warm, Linux)",
+            "value": 0.4709203125066667,
             "unit": "seconds"
           }
         ]
