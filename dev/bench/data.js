@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797927387131,
+  "lastUpdate": 1797946475416,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -743346,6 +743346,35 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic watch build time (warm, Linux)",
             "value": 3.0516589169799997,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "alizter@gmail.com",
+            "name": "Ali Caglayan",
+            "username": "Alizter"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "371b5cbdb91c33fb66ba367aa25c94968aea6141",
+          "message": "nix: simplify OxCaml shells and package selection (#18679)\n\nShare compiler setup across the OxCaml shells and remove the unused 5.2\npin. Replace the generic opam overlay with a reader for the fields\nOxCaml uses, keeping package selection and build overrides together in\n`ox-package-set.nix`.",
+          "timestamp": "2026-12-22T13:27:21Z",
+          "tree_id": "50732090238e953eae3e63dfece251e5dbfda8c1",
+          "url": "https://github.com/ocaml/dune/commit/371b5cbdb91c33fb66ba367aa25c94968aea6141"
+        },
+        "date": 1797946185037,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic watch build time (warm, Linux)",
+            "value": 2.7333434399666667,
             "unit": "seconds"
           }
         ]
