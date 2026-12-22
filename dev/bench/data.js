@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797980799211,
+  "lastUpdate": 1797981058246,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -528255,6 +528255,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic build time (warm, Linux)",
             "value": 0.40617306188666663,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "alizter@gmail.com",
+            "name": "Ali Caglayan",
+            "username": "Alizter"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "bde5d07286866e81238f72ddace031cb94a6fe4c",
+          "message": "refactor(describe): share test metadata construction (#18728)\n\nShare `enabled_if` evaluation, package and location formatting, and\nrecord construction across executable, cram and inline tests in `dune\ndescribe tests`. Each stanza still determines its own names and targets.",
+          "timestamp": "2026-12-22T22:59:35Z",
+          "tree_id": "1df467de5d7c9a33e8c0e455cdd19fa9254717ed",
+          "url": "https://github.com/ocaml/dune/commit/bde5d07286866e81238f72ddace031cb94a6fe4c"
+        },
+        "date": 1797981056589,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic build time (cold, Linux)",
+            "value": 49.069375167986664,
+            "unit": "seconds"
+          },
+          {
+            "name": "synthetic build time (warm, Linux)",
+            "value": 0.4021661470133333,
             "unit": "seconds"
           }
         ]
