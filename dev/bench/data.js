@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797956816072,
+  "lastUpdate": 1797957032289,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -527949,6 +527949,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic build time (warm, Linux)",
             "value": 0.4260900744933333,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "alizter@gmail.com",
+            "name": "Ali Caglayan",
+            "username": "Alizter"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "118fe4e1ddd18598c95813c3d0855fbd42ca40e9",
+          "message": "fix(stdune): accept doubled separators in `Path.drop_prefix` (#17780)\n\n`dune promote $PWD//foo.ml` crashes with the internal error\n\"Local.relative: received absolute path\". `dune describe pp`, `dune\ndescribe workspace`, `dune ocaml top` and `dune ocaml top-module` crash\nthe same way. It takes a doubled separator right after the workspace\nroot, which is what `$dir/foo.ml` turns into when `$dir` is the root\nwith a slash at the end. 3.25.0 has the same bug.\n\nThese commands resolve absolute paths with `Common.source_path`, which\ncalls `Path.drop_prefix`. That drops the root and one separator, so\n`/foo.ml` is left, and `Local.of_string` raises on it.\n\n`Path.Expert.drop_absolute_prefix` has skipped every separator since\n#17426. The fix moves that loop out so `Path.drop_prefix` uses it too. A\npath with a single separator there resolves as before.\n\nTests\n\n- The tests went in on their own as #18704, an expect test next to the\nother `Path.drop_prefix` ones in `otherlibs/stdune/test/path_tests.ml`\nand one more case in the cram test\n`absolute-paths/describe-pp-absolute.t`, both recording current\nbehavior.\n- The fix commit here updates their expected output, so its test diff\nshows the change.\n\nValidation on macOS arm64, OCaml 5.5.0\n\n- On main 15a2157fa, which has #18704, both tests fail with the fix\nreverted and pass with it.\n- `dune build @check @fmt` (OCamlformat 0.30.0) passes, apart from\n`dune-monitor`, which needs `nottui` and wasn't built.\n- Before the rebase, on main 3f65933e1, `dune build @check @fmt\n@runtest` failed only in `fsevents_tests.ml` and\n`dune_file_watcher_tests_macos.ml`, two macOS FSEvents tests that also\nfail without the fix, and in `dune-monitor`. By hand, all five commands\nprinted the same thing with a doubled separator as with a single one,\nand a path outside the workspace still got its error. Neither was redone\nafter the rebase.\n- Linux, Windows and hosted CI were not run locally.\n\nAI assistance (Claude Code) was used to investigate the issue, write the\nfix and tests, and run the validation.\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)",
+          "timestamp": "2026-12-22T16:19:40Z",
+          "tree_id": "7a450bf5d04d74a5a4cf7f6d58a12c16306ae22b",
+          "url": "https://github.com/ocaml/dune/commit/118fe4e1ddd18598c95813c3d0855fbd42ca40e9"
+        },
+        "date": 1797957030944,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic build time (cold, Linux)",
+            "value": 41.57596721816,
+            "unit": "seconds"
+          },
+          {
+            "name": "synthetic build time (warm, Linux)",
+            "value": 0.33151110002,
             "unit": "seconds"
           }
         ]
