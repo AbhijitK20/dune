@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797981576626,
+  "lastUpdate": 1797981839584,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -528289,6 +528289,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic build time (warm, Linux)",
             "value": 0.4021661470133333,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "alizter@gmail.com",
+            "name": "Ali Caglayan",
+            "username": "Alizter"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "84d0ef3de9ee7a6381bd96ceb388a1501248085a",
+          "message": "refactor(exec): pass the workspace root to program lookup (#18716)\n\nProgram lookup only needs the workspace root from `Common.t`. Pass it\ndirectly to `Exec.get_path` and reuse it for argument expansion in `dune\nexec` and `dune describe location`.",
+          "timestamp": "2026-12-22T23:02:31Z",
+          "tree_id": "b9cc998922fe06fa90e3c43a36792d90a4ec47f2",
+          "url": "https://github.com/ocaml/dune/commit/84d0ef3de9ee7a6381bd96ceb388a1501248085a"
+        },
+        "date": 1797981838145,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic build time (cold, Linux)",
+            "value": 50.40784788323333,
+            "unit": "seconds"
+          },
+          {
+            "name": "synthetic build time (warm, Linux)",
+            "value": 0.40138875537333335,
             "unit": "seconds"
           }
         ]
