@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797916194918,
+  "lastUpdate": 1797916461563,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -527473,6 +527473,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic build time (warm, Linux)",
             "value": 0.43672285666000005,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "alizter@gmail.com",
+            "name": "Ali Caglayan",
+            "username": "Alizter"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "2223e79473398034264051ef618b80731953efc3",
+          "message": "ci: update OCaml trunk and OxCaml pins in one weekly workflow (#18678)\n\nRun the OCaml trunk and OxCaml updates as independent jobs that open\nseparate PRs. The OxCaml updater reads the compiler tag from the latest\nrelease in the opam repository so the two pins stay in sync.\n\nFixes #14280",
+          "timestamp": "2026-12-22T05:01:19Z",
+          "tree_id": "06a0a94d30095615d4d835f0f80df335c7e0a697",
+          "url": "https://github.com/ocaml/dune/commit/2223e79473398034264051ef618b80731953efc3"
+        },
+        "date": 1797916460062,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic build time (cold, Linux)",
+            "value": 50.91905392738667,
+            "unit": "seconds"
+          },
+          {
+            "name": "synthetic build time (warm, Linux)",
+            "value": 0.4150729763866667,
             "unit": "seconds"
           }
         ]
