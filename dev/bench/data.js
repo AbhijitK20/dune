@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797982867739,
+  "lastUpdate": 1797983142731,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -528323,6 +528323,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic build time (warm, Linux)",
             "value": 0.40138875537333335,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "alizter@gmail.com",
+            "name": "Ali Caglayan",
+            "username": "Alizter"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "1b6465de3dbd54b7de9e001e588fe8cee944da0d",
+          "message": "test(exec): show that RPC ignores --context for relative executables (#18738)\n\nRun `dune exec --context alt ./foo.exe` before and after starting a\nwatch server. Direct execution selects `alt`, but the RPC path uses\n`default`. This records the existing discrepancy without changing either\ncode path.",
+          "timestamp": "2026-12-22T23:31:57Z",
+          "tree_id": "d4f5bdedb118c82988007bdaa078a05b87170341",
+          "url": "https://github.com/ocaml/dune/commit/1b6465de3dbd54b7de9e001e588fe8cee944da0d"
+        },
+        "date": 1797983141329,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic build time (cold, Linux)",
+            "value": 52.75371391276,
+            "unit": "seconds"
+          },
+          {
+            "name": "synthetic build time (warm, Linux)",
+            "value": 0.4256298831733334,
             "unit": "seconds"
           }
         ]
