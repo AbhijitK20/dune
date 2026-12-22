@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797902706835,
+  "lastUpdate": 1797902923383,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -527167,6 +527167,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic build time (warm, Linux)",
             "value": 0.3024802967666667,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "alizter@gmail.com",
+            "name": "Ali Caglayan",
+            "username": "Alizter"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "b3027cac29811606ed3b0ac9707622f06d335a51",
+          "message": "build: align csexp and lwt development bounds with dune-rpc-lwt (#18671)\n\nRequire `csexp >= 1.5.0` and `lwt >= 5.6.0` for Dune’s development\nsetup, matching the bounds already declared by `dune-rpc-lwt`. This\nsplits the version bounds out of #17002 without changing the platform\nfilters or the secondary compiler fallback.",
+          "timestamp": "2026-12-22T01:18:21Z",
+          "tree_id": "811139816914d9b13d54c66aac40858a0c5401d4",
+          "url": "https://github.com/ocaml/dune/commit/b3027cac29811606ed3b0ac9707622f06d335a51"
+        },
+        "date": 1797902922086,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic build time (cold, Linux)",
+            "value": 41.488471249886665,
+            "unit": "seconds"
+          },
+          {
+            "name": "synthetic build time (warm, Linux)",
+            "value": 0.3351681787933334,
             "unit": "seconds"
           }
         ]
