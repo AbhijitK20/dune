@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797902923383,
+  "lastUpdate": 1797903358485,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -742527,6 +742527,35 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic watch build time (warm, Linux)",
             "value": 2.6575734322266666,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "alizter@gmail.com",
+            "name": "Ali Caglayan",
+            "username": "Alizter"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "eee4e24276d39fac488ef987386aa2c00a441d37",
+          "message": "test(pkg): cover filtered and single-root depopt constraints (#18672)\n\nExercise a Linux-only constraint on both Linux and macOS, and an\nimpossible constraint when the depopt is the only solver root. Both\ncases currently ignore the active constraint. Extends #18669 ahead of\n#18670.\n\nRelated to #13223",
+          "timestamp": "2026-12-22T01:25:05Z",
+          "tree_id": "09734dc6e8e37fe201807a464a4500c824020003",
+          "url": "https://github.com/ocaml/dune/commit/eee4e24276d39fac488ef987386aa2c00a441d37"
+        },
+        "date": 1797903061173,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic watch build time (warm, Linux)",
+            "value": 2.81717833774,
             "unit": "seconds"
           }
         ]
