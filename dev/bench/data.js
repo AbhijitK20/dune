@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797966452301,
+  "lastUpdate": 1797966774780,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -528085,6 +528085,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic build time (warm, Linux)",
             "value": 0.30355801396000004,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "alizter@gmail.com",
+            "name": "Ali Caglayan",
+            "username": "Alizter"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "6966710ed347607649b357cca7be4df2712cb082",
+          "message": "fix(describe): handle cycles when listing transitive package dependencies (#18720)\n\nIf workspace packages `a` and `b` depend on each other, `dune pkg\nvalidate-lockdir` accepts the lockdir but `dune describe pkg\nlist-locked-dependencies --transitive` crashes. The query needs to know\nwhich packages are reachable, not the order in which to build them.\nVisit each package once so the command reports `b` for `a` and `a` for\n`b` without revisiting the cycle.",
+          "timestamp": "2026-12-22T18:56:01Z",
+          "tree_id": "4604916f45caa2c009695318931b56c1be7de38d",
+          "url": "https://github.com/ocaml/dune/commit/6966710ed347607649b357cca7be4df2712cb082"
+        },
+        "date": 1797966773623,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic build time (cold, Linux)",
+            "value": 62.49906389306667,
+            "unit": "seconds"
+          },
+          {
+            "name": "synthetic build time (warm, Linux)",
+            "value": 0.4689884472933334,
             "unit": "seconds"
           }
         ]
