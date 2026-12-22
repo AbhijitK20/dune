@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797973229567,
+  "lastUpdate": 1797973883735,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -744354,6 +744354,35 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic watch build time (warm, Linux)",
             "value": 3.73224001092,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "alizter@gmail.com",
+            "name": "Ali Caglayan",
+            "username": "Alizter"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "12d0ac8b14066ccc1c270fc59d610f08051ddf16",
+          "message": "refactor(pkg): avoid sorting search results twice (#18729)\n\nPackage map bindings are already in name order. Use a stable partition\nto put exact matches first in `dune pkg search` and keep the map order\nwhen there is no query.",
+          "timestamp": "2026-12-22T20:52:06Z",
+          "tree_id": "232f367cdddfc993d226ec02251f158c4d2ea6b4",
+          "url": "https://github.com/ocaml/dune/commit/12d0ac8b14066ccc1c270fc59d610f08051ddf16"
+        },
+        "date": 1797973394530,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic watch build time (warm, Linux)",
+            "value": 3.7285909308066665,
             "unit": "seconds"
           }
         ]
