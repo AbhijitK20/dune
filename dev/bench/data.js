@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797972081247,
+  "lastUpdate": 1797972909418,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -744291,6 +744291,35 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic watch build time (warm, Linux)",
             "value": 3.297639692946667,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "alizter@gmail.com",
+            "name": "Ali Caglayan",
+            "username": "Alizter"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "472468faa829a6f905da54eb6560dc131c1016fd",
+          "message": "perf(pkg): avoid reloading tool lock directories for each package (#18722)\n\nKeep the lock directory path, versioning flag and platform in the\npackage database instead of looking them up for each package. Unlike\nworkspace lock directories, tool lock directories were reloaded in full\non each lookup. In the reproduction from #18721, rebuilding a tool with\ntwo dependencies now loads its lock directory once instead of four\ntimes.",
+          "timestamp": "2026-12-22T20:30:06Z",
+          "tree_id": "4dc8b2f3e8fdfabdd701c3d6bc502f3d294456d0",
+          "url": "https://github.com/ocaml/dune/commit/472468faa829a6f905da54eb6560dc131c1016fd"
+        },
+        "date": 1797972420325,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic watch build time (warm, Linux)",
+            "value": 3.73224001092,
             "unit": "seconds"
           }
         ]
