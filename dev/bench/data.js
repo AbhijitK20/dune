@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797985879935,
+  "lastUpdate": 1797986428580,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -744858,6 +744858,35 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic watch build time (warm, Linux)",
             "value": 2.78039160488,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "alizter@gmail.com",
+            "name": "Ali Caglayan",
+            "username": "Alizter"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "1e8da82314337174aac282546a77e48a4aa4ccd5",
+          "message": "refactor(describe): drop the unused build system callback argument (#18745)\n\nAll six callers of `Build.describe` ignore the build system argument.\nKeep setup inside `Build.describe` and pass only the workspace root and\nsuper context to its callback.",
+          "timestamp": "2026-12-23T00:29:47Z",
+          "tree_id": "edc86d0d4d7d46125cc123fe95932246e50f648b",
+          "url": "https://github.com/ocaml/dune/commit/1e8da82314337174aac282546a77e48a4aa4ccd5"
+        },
+        "date": 1797986026938,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic watch build time (warm, Linux)",
+            "value": 3.14151512324,
             "unit": "seconds"
           }
         ]
