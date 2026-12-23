@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797984927546,
+  "lastUpdate": 1797985213381,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -528391,6 +528391,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic build time (warm, Linux)",
             "value": 0.4765761005533333,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "alizter@gmail.com",
+            "name": "Ali Caglayan",
+            "username": "Alizter"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "910c667070748de36a7b01114cfeb26ada936e0e",
+          "message": "refactor(cli): share build request setup between local and RPC builds (#18733)\n\nRename `Common.action_builder_of_rpc_request` to\n`Common.action_builder_of_request` and reuse it for local batch and\nwatch builds. This removes the duplicate setup in `Build`.",
+          "timestamp": "2026-12-23T00:04:39Z",
+          "tree_id": "29d7dce422b3a9f4d61f6622e9e89e4c37c876bf",
+          "url": "https://github.com/ocaml/dune/commit/910c667070748de36a7b01114cfeb26ada936e0e"
+        },
+        "date": 1797985211854,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic build time (cold, Linux)",
+            "value": 54.37456766476,
+            "unit": "seconds"
+          },
+          {
+            "name": "synthetic build time (warm, Linux)",
+            "value": 0.4791382815133334,
             "unit": "seconds"
           }
         ]
