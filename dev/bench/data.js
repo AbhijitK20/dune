@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797985213381,
+  "lastUpdate": 1797985640074,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -744795,6 +744795,35 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic watch build time (warm, Linux)",
             "value": 3.1967251481133334,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "alizter@gmail.com",
+            "name": "Ali Caglayan",
+            "username": "Alizter"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "27c5d7391f4697357540c899d32c30345ceb75a2",
+          "message": "refactor(utop): narrow the scope of context and environment bindings (#18744)\n\nLook up the super context once and derive the build context from it.\nCompute the `findlib.conf` path only for a locked dev tool and keep\nlibrary resolution local to the environment setup.",
+          "timestamp": "2026-12-23T00:11:52Z",
+          "tree_id": "1671fbf88bd44883f6f54e5077229277c9162365",
+          "url": "https://github.com/ocaml/dune/commit/27c5d7391f4697357540c899d32c30345ceb75a2"
+        },
+        "date": 1797985351425,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic watch build time (warm, Linux)",
+            "value": 2.78039160488,
             "unit": "seconds"
           }
         ]
