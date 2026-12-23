@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797984067059,
+  "lastUpdate": 1797984391202,
   "repoUrl": "https://github.com/ocaml/dune",
   "entries": {
     "Melange Benchmark": [
@@ -528357,6 +528357,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic build time (warm, Linux)",
             "value": 0.4256298831733334,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "alizter@gmail.com",
+            "name": "Ali Caglayan",
+            "username": "Alizter"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "d13d7a6114687f6b21f1d7b8bb4a15bd55f78014",
+          "message": "test(describe): cover Windows drive letter normalization (#18737)\n\nPass a native workspace root with a lowercase drive letter and an\nabsolute source path with an uppercase drive letter to `dune describe\npp`. Check that Dune resolves the file inside the workspace.",
+          "timestamp": "2026-12-22T23:50:18Z",
+          "tree_id": "9f08fe72e63a385b3d62be81a9cb4944d65bdd97",
+          "url": "https://github.com/ocaml/dune/commit/d13d7a6114687f6b21f1d7b8bb4a15bd55f78014"
+        },
+        "date": 1797984390010,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic build time (cold, Linux)",
+            "value": 62.73338056462,
+            "unit": "seconds"
+          },
+          {
+            "name": "synthetic build time (warm, Linux)",
+            "value": 0.4765761005533333,
             "unit": "seconds"
           }
         ]
